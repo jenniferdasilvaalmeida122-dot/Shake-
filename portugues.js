@@ -2,7 +2,7 @@ const traducoes = new Map(Object.entries({
   "Studio Era | Homepage": "Studio Era | Página inicial",
   "Black Friday Sale:": "Oferta de Black Friday:",
   "26% OFF": "26% de desconto",
-  "No lock-in contract • Cancel anytime": "Sem fidelidade • Cancele quando quiser",
+  "No lock-in contract • Cancel anytime": "🍑",
   "Burn fat.": "Queime gordura.",
   "Build muscle.": "Ganhe músculos.",
   "Boost energy.": "Tenha mais energia.",
