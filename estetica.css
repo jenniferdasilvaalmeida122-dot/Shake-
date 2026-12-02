@@ -1,0 +1,139 @@
+body {
+  background: #eef1ec !important;
+}
+
+#main {
+  --shake-green: #08783f;
+  --shake-orange: #c44a0c;
+  --shake-cream: #fffaf4;
+  --shake-white: #fff;
+  --shake-ink: #192820;
+  --shake-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  width: 100%;
+  max-width: 500px;
+  margin-inline: auto;
+  box-shadow: 0 0 40px #23362924;
+}
+
+#main [data-framer-name="Responsive Landing Page"] {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+#main :has(> section[data-screen-label="Hero"]) {
+  --st-display: var(--shake-font) !important;
+  --st-text: var(--shake-font) !important;
+  background: var(--shake-white) !important;
+  color: var(--shake-ink) !important;
+  overflow: clip;
+}
+
+#main .st-bf {
+  background: #bc4407 !important;
+  padding-block: 9px !important;
+}
+
+#main section[data-screen-label] {
+  margin-top: 0 !important;
+  border-radius: 0 !important;
+  padding-block: 46px !important;
+}
+
+#main section[data-screen-label]:nth-of-type(even) {
+  background: var(--shake-cream) !important;
+}
+
+#main section[data-screen-label]:nth-of-type(odd) {
+  background: var(--shake-white) !important;
+}
+
+#main section[data-screen-label="Hero"] {
+  background: linear-gradient(180deg, #fff9f1, #fff 88%) !important;
+  padding-block: 27px 36px !important;
+}
+
+#main [data-screen-label="Hero"] > div {
+  display: flex !important;
+  flex-direction: column;
+  gap: 22px !important;
+  min-height: 0 !important;
+  padding: 0 clamp(16px, 4vw, 26px) !important;
+}
+
+#main [data-screen-label="Hero"] > div > div:first-child {
+  width: 100%;
+  text-align: center !important;
+}
+
+#main [data-screen-label="Hero"] h1 {
+  max-width: 22ch;
+  margin-inline: auto !important;
+  font-size: clamp(25px, 6.3vw, 32px) !important;
+  font-weight: 850 !important;
+  line-height: 1.13 !important;
+  text-transform: none !important;
+  color: var(--shake-green) !important;
+  background: linear-gradient(115deg, #087842 32%, #487612 64%, #b54406);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#main [data-screen-label="Hero"] p {
+  margin: 12px auto 0 !important;
+  font-size: 15px !important;
+  color: #46554d !important;
+  line-height: 1.55 !important;
+}
+
+#main [data-screen-label="Hero"] img {
+  height: auto !important;
+  aspect-ratio: auto !important;
+  border-radius: 16px !important;
+  box-shadow: 0 12px 26px #273c3020;
+}
+
+#main [data-screen-label="Hero"] .st-btn-red {
+  max-width: 100%;
+  padding: 15px 23px !important;
+  background: linear-gradient(110deg, #067534, #42810b) !important;
+  box-shadow: 0 8px 24px #09834442;
+  color: #fff !important;
+  text-transform: uppercase;
+  letter-spacing: .035em;
+  font-size: 14px !important;
+  white-space: normal !important;
+}
+
+#main [data-screen-label="Hero"] .st-btn-red:hover {
+  background: #086934 !important;
+}
+
+#main section[data-screen-label] h2 {
+  color: var(--shake-green) !important;
+  font-size: clamp(24px, 6vw, 31px) !important;
+  line-height: 1.13 !important;
+  text-transform: none !important;
+}
+
+#main section[data-screen-label] h2 > div + div {
+  color: var(--shake-orange) !important;
+}
+
+#main section[data-screen-label]:not([data-screen-label="Hero"]) > div:first-child h2::after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 4px;
+  margin: 13px auto 0;
+  border-radius: 99px;
+  background: #f47727;
+}
+
+#main [data-screen-label="Get stronger from your living room"] h3 {
+  text-transform: none !important;
+  line-height: 1.2 !important;
+}
+
+#main [data-screen-label="Get stronger from your living room"] > div:nth-child(2) > div {
+  box-shadow: 0 5px 18px #26382a12;
+}
