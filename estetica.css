@@ -137,3 +137,61 @@ body {
 #main [data-screen-label="Get stronger from your living room"] > div:nth-child(2) > div {
   box-shadow: 0 5px 18px #26382a12;
 }
+
+#main [data-screen-label="Get stronger from your living room"] > div:nth-child(2) > div:first-child:has(.shake-planner) {
+  display: block !important;
+  background: var(--shake-cream);
+}
+
+#main .shake-planner {
+  margin: 10px 16px 20px;
+  padding: 17px;
+  border: 1px solid #dbe6db;
+  border-radius: 18px;
+  background: #f2f8ee;
+  color: var(--shake-ink);
+  font-family: var(--shake-font);
+}
+
+.shake-planner h4 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  color: var(--shake-green);
+}
+
+.shake-planner ul {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.shake-planner li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px;
+  border-radius: 10px;
+  background: #fff;
+  font-size: .85rem;
+  line-height: 1.35;
+}
+
+.shake-planner .shake-planner-day {
+  flex: 0 0 34px;
+  color: var(--shake-green);
+  font-size: .72rem;
+}
+
+.shake-planner small {
+  display: block;
+  margin-top: 2px;
+  color: #496052;
+}
+
+.shake-planner p {
+  margin: 14px 0 0;
+  font-size: .82rem;
+  line-height: 1.45;
+}
