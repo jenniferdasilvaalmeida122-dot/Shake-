@@ -531,7 +531,7 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .shake-offer-buy {
+  :is(.shake-offer-buy, .st-btn-red, .st-btn-soft, .st-btn-light) {
     animation: shake-buy-pulse 2s cubic-bezier(.4, 0, .6, 1) infinite;
   }
 }
