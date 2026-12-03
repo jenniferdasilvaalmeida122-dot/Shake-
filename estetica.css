@@ -225,7 +225,7 @@ body {
 #main section.shake-bonuses[data-screen-label] {
   --bonus-orange: #ff6b00;
   --bonus-green: #00a844;
-  padding-inline: 12px;
+  padding: 48px 12px !important;
   background: #fff9f2 !important;
   text-align: center;
 }
@@ -233,7 +233,11 @@ body {
 #main .shake-bonuses h2 {
   margin: 0;
   color: #1a1a1a !important;
-  font-weight: 850;
+  font-size: 24px !important;
+  font-weight: 800;
+  line-height: 32px !important;
+  letter-spacing: -.025em;
+  text-transform: uppercase !important;
   text-wrap: balance;
 }
 
@@ -243,17 +247,17 @@ body {
 
 .shake-bonuses > p {
   max-width: 39ch;
-  margin: 13px auto 30px;
+  margin: 8px auto 32px;
   color: #555;
-  font-size: 15px;
-  line-height: 1.45;
+  font-size: 14px;
+  line-height: 20px;
 }
 
 .shake-bonuses ol {
   display: grid;
   gap: 16px;
   margin: 0;
-  padding: 8px 0 0;
+  padding: 0;
   list-style: none;
 }
 
@@ -262,25 +266,26 @@ body {
   display: grid;
   grid-template-columns: clamp(68px, 20vw, 98px) minmax(0, 1fr);
   align-items: center;
-  gap: 13px;
-  padding: 11px;
-  border: 1px solid #fae8d9;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #ff6b001a;
   border-radius: 16px;
   background: #fff;
-  box-shadow: 0 7px 17px #573a2210;
+  box-shadow: 0 4px 14px #1f293714;
   text-align: left;
 }
 
 .shake-bonus-tag {
   position: absolute;
   z-index: 1;
-  inset: -9px auto auto -4px;
-  padding: 5px 11px;
+  inset: -8px auto auto -4px;
+  padding: 4px 10px;
   border-radius: 6px 999px 999px 6px;
   background: var(--bonus-orange);
   color: #fff;
-  font-size: 10px;
-  font-weight: 850;
+  font-size: 9px;
+  font-weight: 900;
+  line-height: 13.5px;
   letter-spacing: .075em;
   text-transform: uppercase;
 }
@@ -320,33 +325,36 @@ body {
 .shake-bonuses li h3 {
   margin: 0;
   color: #1a1a1a;
-  font-size: clamp(15px, 4vw, 18px);
-  font-weight: 850;
+  font-size: 15px;
+  font-weight: 800;
   line-height: 1.18;
 }
 
 .shake-bonuses li p {
-  margin: 5px 0 0;
+  margin: 4px 0 0;
   color: #6b7280;
-  font-size: 13px;
-  line-height: 1.4;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
 }
 
 .shake-bonus-values {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 4px 12px;
-  margin-top: 9px;
+  gap: 4px 8px;
+  margin-top: 8px;
 }
 
 .shake-bonus-values del {
-  color: #747c88;
+  color: #9ca3af;
   font-size: 11px;
-  font-weight: 750;
+  font-weight: 800;
 }
 
 .shake-bonus-included {
+  padding: 4px 10px;
+  border-radius: 999px;
   color: var(--bonus-green);
   font-size: 11px;
   font-weight: 850;
