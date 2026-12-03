@@ -1,13 +1,13 @@
 body {
-  background: #eef1ec !important;
+  background: #f3f0ea !important;
 }
 
 #main {
-  --shake-green: #08783f;
-  --shake-orange: #c44a0c;
+  --shake-accent: #c74700;
+  --shake-orange: #c74700;
   --shake-cream: #fffaf4;
   --shake-white: #fff;
-  --shake-ink: #192820;
+  --shake-ink: #252018;
   --shake-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   width: 100%;
   max-width: 500px;
@@ -29,7 +29,7 @@ body {
 }
 
 #main .st-bf {
-  background: #ff6b00 !important;
+  background: #ff6200 !important;
   padding-block: 9px !important;
 }
 
@@ -72,8 +72,8 @@ body {
   font-weight: 850 !important;
   line-height: 1.13 !important;
   text-transform: none !important;
-  color: var(--shake-green) !important;
-  background: linear-gradient(115deg, #087842 32%, #487612 64%, #b54406);
+  color: var(--shake-accent) !important;
+  background: linear-gradient(115deg, #bd3900 10%, #e64b00 57%, #b75400);
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -81,7 +81,7 @@ body {
 #main [data-screen-label="Hero"] p {
   margin: 12px auto 0 !important;
   font-size: 15px !important;
-  color: #46554d !important;
+  color: #544738 !important;
   line-height: 1.55 !important;
 }
 
@@ -95,9 +95,9 @@ body {
 #main [data-screen-label="Hero"] .st-btn-red {
   max-width: 100%;
   padding: 15px 23px !important;
-  background: linear-gradient(110deg, #067534, #42810b) !important;
-  box-shadow: 0 8px 24px #09834442;
-  color: #fff !important;
+  background: linear-gradient(110deg, #ffe000, #ffb000) !important;
+  box-shadow: 0 8px 24px #ffac0052;
+  color: #241400 !important;
   text-transform: uppercase;
   letter-spacing: .035em;
   font-size: 14px !important;
@@ -105,11 +105,11 @@ body {
 }
 
 #main [data-screen-label="Hero"] .st-btn-red:hover {
-  background: #086934 !important;
+  background: #ffb300 !important;
 }
 
 #main section[data-screen-label] h2 {
-  color: var(--shake-green) !important;
+  color: var(--shake-accent) !important;
   font-size: clamp(24px, 6vw, 31px) !important;
   line-height: 1.13 !important;
   text-transform: none !important;
@@ -126,7 +126,7 @@ body {
   height: 4px;
   margin: 13px auto 0;
   border-radius: 99px;
-  background: #f47727;
+  background: #ffb300;
 }
 
 #main [data-screen-label="Get stronger from your living room"] h3 {
@@ -171,7 +171,7 @@ body {
 }
 
 .shake-cardapio-fit h3 span {
-  color: #078344;
+  color: #c74700;
 }
 
 .shake-cardapio-fit h3::after {
@@ -181,7 +181,7 @@ body {
   height: 4px;
   margin: 15px auto 22px;
   border-radius: 999px;
-  background: #ff6a12;
+  background: #ff6400;
 }
 
 .shake-cardapio-fit ul {
@@ -217,14 +217,14 @@ body {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: #d2f1df;
-  color: #087d3f;
+  background: #ffe04b;
+  color: #6f3300;
   font-weight: 800;
 }
 
 #main section.shake-bonuses[data-screen-label] {
-  --bonus-orange: #ff6b00;
-  --bonus-green: #00a844;
+  --bonus-orange: #ff6200;
+  --bonus-accent: #713300;
   padding: 48px 12px !important;
   background: #fff9f2 !important;
   text-align: center;
@@ -268,7 +268,7 @@ body {
   align-items: center;
   gap: 12px;
   padding: 12px;
-  border: 1px solid #ff6b001a;
+  border: 1px solid #ff62001a;
   border-radius: 16px;
   background: #fff;
   box-shadow: 0 4px 14px #1f293714;
@@ -333,7 +333,8 @@ body {
 .shake-bonus-included {
   padding: 4px 10px;
   border-radius: 999px;
-  color: var(--bonus-green);
+  color: var(--bonus-accent);
+  background: #ffe04b;
   font-size: 11px;
   font-weight: 850;
   letter-spacing: .045em;
@@ -348,4 +349,17 @@ img[src*="/primeiro-antes-depois.jpg#"] {
 
 img[src$="/primeiro-antes-depois.jpg#depois"] {
   margin-left: -100%;
+}
+
+#main .st-bf {
+  color: #241400 !important;
+}
+
+#main .st-btn-red {
+  background: #ffcc00 !important;
+  color: #241400 !important;
+}
+
+#main .st-btn-red:hover {
+  background: #ffad00 !important;
 }
