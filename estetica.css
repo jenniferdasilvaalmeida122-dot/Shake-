@@ -384,42 +384,11 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   );
 }
 
-.shake-offer-once {
-  display: grid;
-  align-content: start;
-  gap: 10px;
-  padding: 24px clamp(14px, 5vw, 28px);
-  border: 2px solid #ff6200;
-  border-radius: 28px;
+.shake-offer-restored {
   background: #fff;
-  color: #252018;
-}
-
-.shake-offer-once h3,
-.shake-offer-once p {
-  margin: 0;
-}
-
-.shake-offer-payment {
-  font-weight: 700;
-}
-
-.shake-offer-price {
-  font-size: clamp(24px, 7.5vw, 42px);
-  font-weight: 850;
-  line-height: 1.1;
-}
-
-.shake-offer-daily {
-  font-size: 14px;
-  line-height: 1.45;
-}
-
-.shake-offer-pending {
-  justify-self: start;
-  padding: 7px 12px;
-  border-radius: 999px;
-  background: #fff3e4;
-  font-size: 13px;
-  font-weight: 650;
+  border: 2.5px solid #ff5100;
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
