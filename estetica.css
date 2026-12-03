@@ -224,7 +224,7 @@ body {
 
 #main section.shake-bonuses[data-screen-label] {
   --bonus-orange: #ff6200;
-  --bonus-accent: #713300;
+  --bonus-accent: #08783f;
   padding: 48px 12px !important;
   background: #fff9f2 !important;
   text-align: center;
@@ -334,7 +334,7 @@ body {
   padding: 4px 10px;
   border-radius: 999px;
   color: var(--bonus-accent);
-  background: #ffe04b;
+  background: #e1f7e9;
   font-size: 11px;
   font-weight: 850;
   letter-spacing: .045em;
