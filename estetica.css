@@ -95,17 +95,11 @@ body {
 #main [data-screen-label="Hero"] .st-btn-red {
   max-width: 100%;
   padding: 15px 23px !important;
-  background: linear-gradient(110deg, #ffe000, #ffb000) !important;
-  box-shadow: 0 8px 24px #ffac0052;
-  color: #241400 !important;
+  box-shadow: 0 8px 24px #07954145;
   text-transform: uppercase;
   letter-spacing: .035em;
   font-size: 14px !important;
   white-space: normal !important;
-}
-
-#main [data-screen-label="Hero"] .st-btn-red:hover {
-  background: #ffb300 !important;
 }
 
 #main section[data-screen-label] h2 {
@@ -355,13 +349,13 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   color: #241400 !important;
 }
 
-#main .st-btn-red {
-  background: #ffcc00 !important;
-  color: #241400 !important;
+#main :is(.st-btn-red, .st-btn-soft, .st-btn-light) {
+  background: #079541 !important;
+  color: #fff !important;
 }
 
-#main .st-btn-red:hover {
-  background: #ffad00 !important;
+#main :is(.st-btn-red, .st-btn-soft, .st-btn-light):hover {
+  background: #067c37 !important;
 }
 
 .shake-phone-preview[src$="/tres-celulares.png"] {
