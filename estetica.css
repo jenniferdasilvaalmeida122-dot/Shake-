@@ -3,8 +3,8 @@ body {
 }
 
 #main {
-  --shake-accent: #ffd000;
-  --shake-accent-secondary: #ffce00;
+  --shake-accent: #c74700;
+  --shake-orange: #c74700;
   --shake-cream: #fffaf4;
   --shake-white: #fff;
   --shake-ink: #252018;
@@ -29,7 +29,7 @@ body {
 }
 
 #main .st-bf {
-  background: #ffd000 !important;
+  background: #ff6200 !important;
   padding-block: 9px !important;
 }
 
@@ -73,10 +73,9 @@ body {
   line-height: 1.13 !important;
   text-transform: none !important;
   color: var(--shake-accent) !important;
-  background: linear-gradient(115deg, #ffe600 10%, #ffc800 57%, #ffd600);
+  background: linear-gradient(115deg, #bd3900 10%, #e64b00 57%, #b75400);
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  -webkit-text-stroke: .65px #5b4300;
 }
 
 #main [data-screen-label="Hero"] p {
@@ -96,9 +95,9 @@ body {
 #main [data-screen-label="Hero"] .st-btn-red {
   max-width: 100%;
   padding: 15px 23px !important;
-  background: #008341 !important;
-  box-shadow: 0 8px 20px #00834132;
-  color: #fff !important;
+  background: linear-gradient(110deg, #ffe000, #ffb000) !important;
+  box-shadow: 0 8px 24px #ffac0052;
+  color: #241400 !important;
   text-transform: uppercase;
   letter-spacing: .035em;
   font-size: 14px !important;
@@ -106,7 +105,7 @@ body {
 }
 
 #main [data-screen-label="Hero"] .st-btn-red:hover {
-  background: #006631 !important;
+  background: #ffb300 !important;
 }
 
 #main section[data-screen-label] h2 {
@@ -117,7 +116,7 @@ body {
 }
 
 #main section[data-screen-label] h2 > div + div {
-  color: var(--shake-accent-secondary) !important;
+  color: var(--shake-orange) !important;
 }
 
 #main section[data-screen-label]:not([data-screen-label="Hero"]) > div:first-child h2::after {
@@ -172,8 +171,7 @@ body {
 }
 
 .shake-cardapio-fit h3 span {
-  color: #ffd000;
-  -webkit-text-stroke: .5px #5b4300;
+  color: #c74700;
 }
 
 .shake-cardapio-fit h3::after {
@@ -183,7 +181,7 @@ body {
   height: 4px;
   margin: 15px auto 22px;
   border-radius: 999px;
-  background: #ffd000;
+  background: #ff6400;
 }
 
 .shake-cardapio-fit ul {
@@ -225,7 +223,7 @@ body {
 }
 
 #main section.shake-bonuses[data-screen-label] {
-  --bonus-yellow: #ffd000;
+  --bonus-orange: #ff6200;
   --bonus-accent: #713300;
   padding: 48px 12px !important;
   background: #fff9f2 !important;
@@ -244,8 +242,7 @@ body {
 }
 
 .shake-bonuses h2 span {
-  color: var(--bonus-yellow);
-  -webkit-text-stroke: .5px #5b4300;
+  color: var(--bonus-orange);
 }
 
 .shake-bonuses > p {
@@ -271,7 +268,7 @@ body {
   align-items: center;
   gap: 12px;
   padding: 12px;
-  border: 1px solid #ffd0002b;
+  border: 1px solid #ff62001a;
   border-radius: 16px;
   background: #fff;
   box-shadow: 0 4px 14px #1f293714;
@@ -284,8 +281,8 @@ body {
   inset: -8px auto auto -4px;
   padding: 4px 10px;
   border-radius: 6px 999px 999px 6px;
-  background: var(--bonus-yellow);
-  color: #241400;
+  background: var(--bonus-orange);
+  color: #fff;
   font-size: 9px;
   font-weight: 900;
   line-height: 13.5px;
@@ -358,23 +355,11 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   color: #241400 !important;
 }
 
-#main .st-btn-red,
-#main .st-btn-light,
-#main .st-btn-soft {
-  background: #008341 !important;
-  color: #fff !important;
+#main .st-btn-red {
+  background: #ffcc00 !important;
+  color: #241400 !important;
 }
 
-#main .st-btn-red:hover,
-#main .st-btn-light:hover,
-#main .st-btn-soft:hover {
-  background: #006631 !important;
-}
-
-#main section[data-screen-label]:not([data-screen-label="Hero"]) h2 {
-  -webkit-text-stroke: .5px #5b4300;
-}
-
-#main section[data-screen-label].shake-bonuses h2 {
-  -webkit-text-stroke: 0;
+#main .st-btn-red:hover {
+  background: #ffad00 !important;
 }
