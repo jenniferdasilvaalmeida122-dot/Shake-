@@ -363,3 +363,62 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 #main .st-btn-red:hover {
   background: #ffad00 !important;
 }
+
+#main {
+  --shake-accent: #604800;
+  --shake-orange: #604800;
+}
+
+#main .st-bf,
+#main section[data-screen-label] h2::after,
+.shake-cardapio-fit h3::after {
+  background: #ffd000 !important;
+}
+
+#main [data-screen-label="Hero"] h1 {
+  color: #624800 !important;
+  background: linear-gradient(115deg, #6b5100, #8a6200);
+}
+
+#main [data-screen-label="Hero"] .st-btn-red,
+#main .st-btn-red,
+#main .st-btn-light,
+#main .st-btn-soft {
+  color: #fff !important;
+  background: #008341 !important;
+  box-shadow: 0 8px 20px #00834132;
+}
+
+#main [data-screen-label="Hero"] .st-btn-red:hover,
+#main .st-btn-red:hover,
+#main .st-btn-light:hover,
+#main .st-btn-soft:hover {
+  background: #006631 !important;
+}
+
+#main section.shake-bonuses[data-screen-label] {
+  --bonus-orange: #ffd000;
+  background: #fffbed !important;
+}
+
+.shake-bonuses h2 span,
+.shake-cardapio-fit h3 span {
+  color: #705200;
+}
+
+.shake-bonus-tag {
+  color: #2d2200;
+}
+
+#main .st-bf > span[style] {
+  color: #523d00 !important;
+}
+
+#main [style*="rgb(255, 81, 0)"]:not(a),
+#main [style*="rgb(255, 105, 0)"]:not(a) {
+  color: #705200 !important;
+}
+
+#main svg [stroke="#ff5100"] {
+  stroke: #e3ac00;
+}
