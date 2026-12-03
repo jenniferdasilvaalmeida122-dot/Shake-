@@ -291,36 +291,14 @@ body {
 }
 
 .shake-bonus-cover {
-  --shake-cover-position: 0% 0%;
-  position: relative;
-  display: grid;
-  grid-template-rows: 1fr 57%;
-  align-items: center;
-  min-height: 92px;
-  padding: 7px 5px 5px;
-  border: 7px solid #fcf5e8;
-  border-radius: 13px;
-  background: #fffefa;
-  color: #163d24;
-  font-size: clamp(9px, 2.7vw, 12px);
-  font-weight: 850;
-  line-height: 1.06;
-  text-align: center;
-  text-transform: uppercase;
-  overflow-wrap: anywhere;
-  box-shadow: inset 4px 0 #1c4b2c, inset 6px 0 #e0e5ce;
+  display: block;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  padding: 5px;
+  border-radius: 12px;
+  background: #fcf5e8;
 }
-
-.shake-bonus-cover::after {
-  content: "";
-  align-self: stretch;
-  border-radius: 2px;
-  background: url("./media/bonus-fotos.png") var(--shake-cover-position) / 200% 200% no-repeat;
-}
-
-.shake-bonuses li:nth-child(2) .shake-bonus-cover { --shake-cover-position: 100% 0%; }
-.shake-bonuses li:nth-child(3) .shake-bonus-cover { --shake-cover-position: 0% 100%; }
-.shake-bonuses li:nth-child(4) .shake-bonus-cover { --shake-cover-position: 100% 100%; }
 
 .shake-bonuses li h3 {
   margin: 0;
