@@ -517,3 +517,21 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   letter-spacing: .06em;
   box-shadow: 0 7px 18px #10c65345;
 }
+
+@keyframes shake-buy-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 6px 20px rgba(0, 200, 83, .35);
+  }
+
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 10px 30px rgba(0, 200, 83, .55);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .shake-offer-buy {
+    animation: shake-buy-pulse 2s cubic-bezier(.4, 0, .6, 1) infinite;
+  }
+}
