@@ -622,10 +622,10 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   top: 60%;
   left: max(12px, env(safe-area-inset-left));
   display: grid;
-  grid-template-columns: 34px minmax(0, 1fr) 30px;
+  grid-template-columns: 29px minmax(0, 1fr) 30px;
   align-items: center;
   gap: 6px;
-  width: min(314px, calc(100vw - 28px));
+  width: min(314px, calc(100vw - 84px));
   padding: 3px 4px 3px 8px;
   box-sizing: border-box;
   pointer-events: none;
@@ -634,12 +634,12 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   background: #fffbf6f5;
   color: #28211b;
   box-shadow: 0 8px 24px #38211226;
-  font: 12px/1.25 system-ui, sans-serif;
+  font: 11px/1.25 system-ui, sans-serif;
 }
 
 .shake-offer-toast img {
-  width: 34px;
-  height: 34px;
+  width: 29px;
+  height: 29px;
   border-radius: 10px;
   object-fit: cover;
 }
@@ -649,7 +649,7 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   flex-wrap: wrap;
   align-items: center;
   gap: 1px 6px;
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .shake-offer-toast-title span {
