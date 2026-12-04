@@ -2,44 +2,47 @@
   const stages = {
     desire: {
       number: 1,
-      messages: ["Oii, linda! 🧡", "Me conta… se você pudesse escolher, qual dessas mudanças mais gostaria de ver no seu corpo?"],
+      messages: ["Oii, linda! 🧡", "Se você pudesse escolher, qual seria a transformação dos seus sonhos?"],
       choices: [
-        ["pernas", "Pernas mais grossas", "difficulty"],
-        ["bumbum", "Bumbum maior e mais volumoso", "difficulty"],
-        ["ambos", "Pernas e bumbum! 😍", "difficulty"],
+        ["pernas", "Engrossar minhas pernas 🦵", "difficulty"],
+        ["bumbum", "Ganhar um bumbum GG 🍑", "difficulty"],
+        ["ambos", "Ganhar perna e bunda sem perder a cintura 😍", "difficulty"],
       ],
     },
     difficulty: {
       number: 2,
-      messages: ["Entendi, linda! 🥰", "Mas me conta uma coisinha…", "O que mais dificulta o seu ganho de massa hoje?"],
+      messages: ["Amei! 😍", "Mas me conta… o que mais atrapalha você a conquistar esse resultado hoje?"],
       choices: [
-        ["peso", "Como, como e não consigo ganhar peso", "nutrition", "Entendo como é frustrante comer várias vezes e sentir que o peso não sai do lugar."],
-        ["comer", "Não consigo comer grandes quantidades", "nutrition", "Faz sentido. Quando você se sente cheia rápido, uma porção maior pode não ser prática."],
-        ["volume", "Treino, mas ganho pouco volume", "nutrition", "Se você já treina, vale olhar também para como se alimenta e descansa ao longo da semana."],
-        ["alimentacao", "Não sei o que comer para ganhar massa", "nutrition", "Com tanta dica por aí, dá mesmo para ficar perdida. Vamos começar pelo básico."],
-        ["inicio", "Ainda estou começando", "nutrition", "Tudo bem começar aos poucos. Entender o papel da alimentação já é um bom primeiro passo."],
+        ["peso", "Como bastante, mas não consigo ganhar corpo", "nutrition", "Entendo. É frustrante sentir que você come bastante e ainda não vê a mudança que procura."],
+        ["comer", "Fico cheia rapidinho e não consigo comer mais", "nutrition", "Faz sentido. Quando você fica cheia rápido, pode ser difícil aumentar as porções."],
+        ["volume", "Treino perna e glúteo, mas não vejo resultado", "nutrition", "Se você já treina, vale olhar também para o que come e como descansa ao longo da semana."],
+        ["medo_barriga", "Quero ganhar massa, mas tenho medo de ganhar barriga", "nutrition", "É compreensível ter esse receio. Não dá para escolher onde o corpo acumula gordura, mas você pode acompanhar suas medidas e ajustar sua rotina aos poucos."],
+        ["alimentacao", "Não sei o que comer para crescer", "nutrition", "Com tanta dica por aí, é normal ficar na dúvida. Vamos começar pelo básico."],
       ],
     },
     nutrition: {
       number: 3,
       messages: [
-        "Sabia que comer bastante nem sempre significa consumir calorias suficientes para ganhar massa?",
-        "Você pode terminar uma refeição completamente cheia e, mesmo assim, não atingir a quantidade de calorias que seu corpo precisa ao longo do dia.",
-        "Por isso, além do treino, não importa apenas quanto você come, mas também o que você come.",
+        "Você sabia que uma mulher pode comer 6 vezes ao dia e ainda assim não consumir calorias suficientes para ganhar massa?",
+        "Parece estranho, né? 😳",
+        "Mas seus músculos não contam quantas vezes você comeu.",
+        "Eles precisam receber calorias e proteínas suficientes para crescer.",
+        "E é aí que muita mulher erra: aumenta o tamanho do prato quando poderia aumentar a quantidade de calorias de cada refeição.",
         "Faz sentido, né?",
       ],
       choices: [
         ["concordo", "Sim! Nunca tinha pensado nisso", "mechanism"],
-        ["entender", "Quero entender melhor", "mechanism", "A sensação de estar cheia não diz exatamente quanta energia uma refeição forneceu. Ingredientes diferentes podem fornecer quantidades diferentes em porções do mesmo tamanho."],
+        ["entender", "Quero entender melhor", "mechanism", "Duas refeições do mesmo tamanho podem ter quantidades diferentes de calorias, dependendo dos ingredientes."],
       ],
     },
     mechanism: {
       number: 4,
       messages: [
-        "E se você pudesse consumir mais calorias sem precisar aumentar tanto o tamanho do seu prato? 👀",
-        "É justamente essa a vantagem dos hipercalóricos caseiros.",
-        "Combinando os ingredientes certos, você consegue preparar vitaminas cremosas, gostosas e ricas em calorias usando alimentos que encontra no supermercado.",
-        "Imagina como seria mais fácil complementar sua alimentação dessa forma, em vez de ficar se esforçando para comer pratos cada vez maiores… 😍",
+        "Agora imagina concentrar centenas de calorias em um único copo de vitamina… 👀",
+        "Sem precisar empurrar mais um prato de comida, comprar suplementos caros ou passar horas na cozinha.",
+        "É justamente essa a vantagem dos hipercalóricos caseiros!",
+        "Mais calorias em menos volume de comida.",
+        "Imagina como isso facilitaria sua rotina! 😍",
       ],
       choices: [
         ["facilitaria", "Facilitaria muito!", "recipe"],
@@ -49,21 +52,20 @@
     recipe: {
       number: 5,
       messages: [
-        "Olha só um exemplo do que você pode preparar na sua própria cozinha! 🥰",
-        "🥛 Leite\n🍌 Banana\n🥜 Pasta de amendoim\n🌾 Aveia",
-        "Apenas alguns ingredientes simples para preparar uma vitamina hipercalórica deliciosa!",
-        "Agora imagina ter centenas de combinações como essa para variar durante a semana e consumir mais calorias sem precisar comer até passar mal…",
+        "Olha só essa BOMBA de calorias! 😳",
+        "Tudo isso em uma única vitamina, com apenas 4 ingredientes!",
+        "Agora imagina ter 360 combinações como essa à sua disposição, sem precisar comer até passar mal ou tomar sempre a mesma vitamina…",
       ],
       choices: [["mais_receitas", "Quero conhecer essas receitas! 😍", "product"]],
     },
     product: {
       number: 6,
       messages: [
-        "É exatamente essa a proposta da Bomba Caseira! 🍑",
-        "O Método das Ex-Magrinhas reúne 360 receitas de hipercalóricos caseiros para mulheres que desejam ganhar massa, engrossar as pernas e desenvolver o bumbum.",
-        "Olha só a evolução de quem combinou o método com uma rotina de treinos! 😍",
-        "Ganhar curvas sem descuidar da cintura. 🍑",
-        "Imagine ter centenas de receitas gostosas à sua disposição, sem precisar gastar com hipercalóricos caros ou ficar procurando receitas na internet todos os dias.",
+        "É exatamente essa a proposta da BOMBA CASEIRA! 🍑",
+        "O Método das Ex-Magrinhas reúne 360 receitas hipercalóricas caseiras para mulheres que querem engrossar as pernas, ganhar bunda e desenvolver um shape mais volumoso.",
+        "Olha só essas evoluções! 😳👇",
+        "Mais pernas, mais glúteos e foco no ganho de massa saudável. 🍑",
+        "Imagina acompanhar sua própria evolução no espelho e perceber a diferença até naquela calça jeans que você adora! 😍",
       ],
       choices: [
         ["metodo", "Quero conhecer o método! 🍑", "offer"],
@@ -73,7 +75,10 @@
     },
     offer: {
       number: 7,
-      messages: ["Agora você pode parar de improvisar sua alimentação e começar a dar ao seu corpo o combustível necessário para acompanhar seus treinos! 🧡"],
+      messages: [
+        "Chega de ficar sem saber o que comer para ganhar corpo!",
+        "Agora você pode dar aos seus músculos o combustível necessário para acompanhar seus treinos.",
+      ],
       choices: [],
     },
   };
@@ -158,7 +163,9 @@
   function recipeCard() {
     const recipe = card("Shake de banana com aveia", "./media/bomba-chat-shake-demo.jpg", "Foto ilustrativa de uma vitamina de banana");
     recipe.append(
-      list(["2 bananas maduras", "300 ml de leite integral", "4 colheres de sopa de aveia", "2 colheres de sopa de pasta de amendoim"]),
+      list(["🥛 300 ml de leite integral", "🍌 2 bananas médias", "🥜 30 g de pasta de amendoim", "🌾 40 g de aveia"]),
+      element("p", "🔥 Aproximadamente 700 calorias"),
+      element("p", "💪 Aproximadamente 25 g de proteína"),
       element("p", "Bata tudo no liquidificador até ficar cremoso. Sirva gelado."),
     );
     const credit = element("a", "Foto: Ourlibrary / Wikimedia Commons (CC0)", "bomba-chat-credit");
@@ -223,17 +230,19 @@
   }
 
   function offerCard() {
-    const offer = card("Bomba Caseira — Método das Ex-Magrinhas", "./media/foto-topo-bb-ja.png", "Imagem do guia Bomba Caseira e das receitas de shakes");
+    const offer = card("BOMBA CASEIRA 🍑", "./media/foto-topo-bb-ja.png", "Imagem do guia Bomba Caseira e das receitas de shakes");
     const bonuses = [...document.querySelectorAll(".shake-bonuses li h3")].map((heading) => heading.textContent.trim());
     const price = document.querySelector("#pricing .shake-offer-total")?.textContent.trim();
     offer.append(
-      element("p", "360 receitas hipercalóricas caseiras para facilitar seu ganho de massa."),
+      element("p", "Método das Ex-Magrinhas", "bomba-chat-card-label"),
+      element("p", "360 receitas hipercalóricas caseiras."),
       list([
-        "Mais calorias sem precisar comer pratos gigantes.",
-        "Vitaminas cremosas, gostosas e fáceis de preparar.",
-        "Ingredientes simples de supermercado.",
-        "Receitas variadas para não enjoar.",
-        "Mais praticidade para manter sua alimentação.",
+        "🔥 Quase uma receita diferente por dia durante um ano.",
+        "🔥 Mais calorias sem precisar comer até passar mal.",
+        "🔥 Vitaminas bomba com ingredientes simples de supermercado.",
+        "🔥 Hipercalóricos caseiros sem depender de suplementos caros.",
+        "🔥 Receitas variadas para não enjoar.",
+        "🔥 Mais praticidade para manter sua alimentação e acompanhar seus treinos.",
       ]),
     );
     if (bonuses.length) {
@@ -245,7 +254,7 @@
 
   function showPurchase() {
     const checkout = checkoutLink();
-    const link = element("a", "QUERO COMEÇAR A GANHAR MASSA 🍑", "bomba-chat-offer");
+    const link = element("a", "QUERO GANHAR PERNAS E BUMBUM 🍑", "bomba-chat-offer");
     link.href = checkout || "#pricing";
     if (!checkout) {
       actions.append(element("p", "Veja a oferta na página. O link de pagamento ainda não está disponível.", "bomba-chat-offer-note"));
@@ -290,7 +299,6 @@
 
     function reveal(index) {
       if (index === messages.length) {
-        if (next === "recipe") log.append(recipeCard());
         if (next === "offer") {
           log.append(offerCard());
           showPurchase();
@@ -309,6 +317,7 @@
       timer = window.setTimeout(() => {
         typing.hidden = true;
         message(messages[index]);
+        if (next === "recipe" && index === (response ? 1 : 0)) log.append(recipeCard());
         if (next === "product" && index === (response ? 3 : 2)) log.append(resultsCarousel());
         reveal(index + 1);
       }, index === 0 ? 320 : 440);
