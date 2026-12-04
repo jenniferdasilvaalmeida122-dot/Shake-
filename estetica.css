@@ -553,45 +553,20 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 }
 
 .shake-progress-card {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
-  padding: 24px clamp(14px, 5vw, 24px);
   border-radius: 28px;
   background: #fff;
-  color: var(--shake-ink);
 }
 
-.shake-progress-card h3 {
-  margin: 0;
-  font-size: clamp(20px, 6vw, 27px);
-  font-weight: 850;
+.shake-progress-heading {
+  padding: 30px 22px 22px;
 }
 
-.shake-progress-card p {
-  margin: 10px 0 16px;
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-.shake-progress-card dl {
-  display: grid;
-  gap: 8px;
-  margin: 0;
-}
-
-.shake-progress-card dl div {
-  padding: 9px 12px;
-  border-radius: 12px;
-  background: #fff3e8;
-}
-
-.shake-progress-card dt {
-  color: #ad3900;
-  font-size: 13px;
-  font-weight: 800;
-}
-
-.shake-progress-card dd {
-  margin: 2px 0 0;
-  font-size: 13px;
-  line-height: 1.4;
+.shake-progress-chart {
+  margin: auto 18px 18px;
+  padding: 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #e6ded9, #ded3cc);
 }
