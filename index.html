@@ -132,6 +132,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- End of headEnd -->
 
 <link rel="stylesheet" href="./estetica.css?v=botoes-sem-brilho">
+<link rel="stylesheet" href="./bomba-chat.css?v=1">
 </head>
 <body>
 	<script async src="https://events.framer.com/script?v=2" data-fid="9a6705cfe1a104627667c44e5a614c9d2d59564aafe4481cf7555564ac0a8d71" data-no-nt></script>
@@ -321,59 +322,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 <!-- SnippetEnd: s3AIT_k2v -->
 
-    <!-- Snippet: vK81McQCJ --><!-- Intercom Widget: start 120 seconds after full page load -->
-<script>
-  window.intercomSettings = {
-    api_base: "https://api-iam.intercom.io",
-    app_id: "fxahkh1o",
-  };
-</script>
-<script>
-(function () {
-  var w = window;
-  var d = document;
-  var state = w.studioEraIntercomDelay;
-  if (state) {
-    if (state.started && typeof w.Intercom === 'function') {
-      w.Intercom('reattach_activator');
-      w.Intercom('update', w.intercomSettings);
-    }
-    return;
-  }
-  state = w.studioEraIntercomDelay = {scheduled:false, started:false};
-  if (typeof w.Intercom !== 'function') {
-    var queue = function () { queue.c(arguments); };
-    queue.q = [];
-    queue.c = function (args) { queue.q.push(args); };
-    w.Intercom = queue;
-  }
-  function start() {
-    if (state.started) return;
-    state.started = true;
-    if (d.getElementById('era-intercom-loader')) return;
-    if (typeof w.Intercom === 'function' && !w.Intercom.q) {
-      w.Intercom('reattach_activator');
-      w.Intercom('update', w.intercomSettings);
-      return;
-    }
-    var s = d.createElement('script');
-    s.id = 'era-intercom-loader';
-    s.type = 'text/javascript';
-    s.async = true;
-    s.src = 'https://widget.intercom.io/widget/fxahkh1o';
-    var first = d.getElementsByTagName('script')[0];
-    first.parentNode.insertBefore(s, first);
-  }
-  function schedule() {
-    if (state.scheduled) return;
-    state.scheduled = true;
-    state.timer = w.setTimeout(start, 120000);
-  }
-  if (d.readyState === 'complete') schedule();
-  else w.addEventListener('load', schedule, {once:true});
-})();
-</script>
-<!-- End Intercom Widget --><!-- SnippetEnd: vK81McQCJ --><!-- End of bodyEnd -->
+    <aside class="bomba-chat" id="bomba-chat" hidden>
+  <button class="bomba-chat-nudge" type="button" hidden tabindex="-1">Come muito e mesmo assim não consegue ganhar massa? 🧡</button>
+  <button class="bomba-chat-launcher" type="button" aria-label="Abrir assistente Bomba Caseira" aria-expanded="false" aria-controls="bomba-chat-panel">🍑</button>
+  <section class="bomba-chat-panel" id="bomba-chat-panel" role="dialog" aria-labelledby="bomba-chat-title" hidden>
+    <header class="bomba-chat-header">
+      <h2 id="bomba-chat-title">Bomba Caseira 🍑</h2>
+      <button class="bomba-chat-close" type="button" aria-label="Fechar conversa">×</button>
+    </header>
+    <div class="bomba-chat-body">
+      <div class="bomba-chat-log" role="log" aria-label="Mensagens da conversa" aria-live="polite"></div>
+      <div class="bomba-chat-typing" role="status" hidden>
+        <span class="bomba-chat-sr">Bomba Caseira está digitando</span>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </div>
+      <div class="bomba-chat-actions"></div>
+    </div>
+  </section>
+</aside>
+<script src="./bomba-chat.js?v=1" defer></script><!-- End of bodyEnd -->
 <script src="./portugues.js?v=2"></script>
 </body>
 </html>

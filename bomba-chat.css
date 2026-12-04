@@ -1,0 +1,216 @@
+.bomba-chat[hidden],
+.bomba-chat [hidden] {
+  display: none !important;
+}
+
+.bomba-chat {
+  --chat-ink: #28211b;
+  --chat-green: #08783f;
+  --chat-orange: #ff5100;
+  position: fixed;
+  z-index: 110;
+  inset: auto max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) auto;
+  width: max-content;
+  max-width: calc(100vw - 28px);
+  color: var(--chat-ink);
+  font: 15px/1.45 system-ui, sans-serif;
+}
+
+.bomba-chat button,
+.bomba-chat a {
+  font: inherit;
+}
+
+.bomba-chat button {
+  cursor: pointer;
+}
+
+.bomba-chat :is(button, a):focus-visible {
+  outline: 2px solid var(--chat-green);
+  outline-offset: 3px;
+}
+
+.bomba-chat .bomba-chat-launcher {
+  display: block;
+  width: 52px;
+  height: 52px;
+  margin-inline-start: auto;
+  padding: 0;
+  border: 1px solid #ffd9c1;
+  border-radius: 50%;
+  background: #fff4e8;
+  box-shadow: 0 5px 18px #38211226;
+  font-size: 27px;
+}
+
+.bomba-chat .bomba-chat-nudge {
+  position: absolute;
+  right: 0;
+  bottom: 62px;
+  width: min(244px, calc(100vw - 28px));
+  padding: 11px 14px;
+  border: 1px solid #f0dfd0;
+  border-radius: 14px 14px 4px 14px;
+  background: #fffaf4;
+  color: var(--chat-ink);
+  box-shadow: 0 6px 20px #3821121a;
+  font-size: 13px;
+  font-weight: 650;
+  text-align: left;
+}
+
+.bomba-chat-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(360px, calc(100vw - 28px));
+  max-height: min(505px, 69dvh);
+  overflow: hidden;
+  border: 1px solid #f1dbc9;
+  border-radius: 20px;
+  background: #fffaf4;
+  box-shadow: 0 10px 36px #3821122e;
+}
+
+.bomba-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 54px;
+  padding: 4px 8px 4px 16px;
+  border-bottom: 1px solid #f0dfd0;
+  background: #fff;
+}
+
+.bomba-chat .bomba-chat-header h2 {
+  margin: 0;
+  color: var(--chat-ink);
+  font: 800 16px/1.25 system-ui, sans-serif;
+}
+
+.bomba-chat .bomba-chat-close {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--chat-ink);
+  font-size: 25px;
+}
+
+.bomba-chat-close:hover {
+  background: #fff0e3;
+}
+
+.bomba-chat-body {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 14px;
+}
+
+.bomba-chat-log,
+.bomba-chat-actions {
+  display: grid;
+  gap: 8px;
+}
+
+.bomba-chat-message {
+  justify-self: start;
+  max-width: 93%;
+  margin: 0;
+  padding: 9px 12px;
+  border: 1px solid #f1e7de;
+  border-radius: 13px 13px 13px 4px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.bomba-chat-message--visitor {
+  justify-self: end;
+  border-color: #f6d8c3;
+  border-radius: 13px 13px 4px 13px;
+  background: #ffeddf;
+  font-weight: 650;
+}
+
+.bomba-chat-actions:not(:empty) {
+  margin-top: 12px;
+}
+
+.bomba-chat-actions :is(button, a) {
+  display: grid;
+  align-content: center;
+  min-height: 42px;
+  padding: 7px 12px;
+  border: 1px solid #edcdb6;
+  border-radius: 11px;
+  background: #fff;
+  color: var(--chat-ink);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.bomba-chat-actions button:hover {
+  background: #fff0e4;
+}
+
+.bomba-chat-actions .bomba-chat-offer {
+  border-color: var(--chat-green);
+  background: var(--chat-green);
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+.bomba-chat-typing {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: max-content;
+  margin-top: 8px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  background: #f6e9de;
+}
+
+.bomba-chat-typing [aria-hidden] {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #946e58;
+}
+
+.bomba-chat-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .bomba-chat-panel,
+  .bomba-chat-nudge,
+  .bomba-chat-message {
+    animation: bomba-chat-in 180ms ease-out;
+  }
+
+  .bomba-chat-typing [aria-hidden] {
+    animation: bomba-chat-dot 900ms ease-in-out infinite alternate;
+  }
+
+  .bomba-chat-typing [aria-hidden]:nth-child(3) { animation-delay: 120ms; }
+  .bomba-chat-typing [aria-hidden]:nth-child(4) { animation-delay: 240ms; }
+
+  @keyframes bomba-chat-in {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes bomba-chat-dot {
+    from { opacity: .4; }
+    to { opacity: 1; }
+  }
+}
