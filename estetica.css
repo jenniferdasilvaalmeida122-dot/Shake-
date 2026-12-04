@@ -619,7 +619,7 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 .shake-offer-toast {
   position: fixed;
   z-index: 105;
-  bottom: max(14px, env(safe-area-inset-bottom));
+  top: 60%;
   left: max(12px, env(safe-area-inset-left));
   display: grid;
   grid-template-columns: 29px minmax(0, 1fr) 30px;
