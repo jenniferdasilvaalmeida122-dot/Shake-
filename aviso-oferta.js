@@ -1,9 +1,22 @@
 (() => {
   const toast = document.getElementById("shake-offer-toast");
-  const pricing = document.getElementById("pricing");
-  if (!toast || !pricing) return;
+  if (!toast) return;
 
-  const message = toast.querySelector(".shake-offer-toast-message");
+  const purchases = [
+    ["Juliana M.", "Campinas, SP"],
+    ["Camila R.", "Goiânia, GO"],
+    ["Amanda O.", "PR"],
+    ["Mariana C.", "MG"],
+    ["Beatriz S.", "PE"],
+    ["Larissa A.", "CE"],
+    ["Gabriela R.", "SC"],
+    ["Letícia S.", "BA"],
+    ["Fernanda L.", "SP"],
+    ["Bruna C.", "DF"],
+  ];
+  const firstPurchase = Math.floor(Math.random() * purchases.length);
+  const buyer = toast.querySelector(".shake-offer-toast-buyer");
+  const place = toast.querySelector(".shake-offer-toast-place");
   const close = toast.querySelector("button");
   let dismissTimer;
   let nextTimer;
@@ -11,12 +24,6 @@
   function hide() {
     window.clearTimeout(dismissTimer);
     toast.hidden = true;
-  }
-
-  function offerMessage(index) {
-    if (index === 1) return "360 receitas hipercalóricas caseiras";
-    const price = pricing.querySelector(".shake-offer-total")?.textContent.trim();
-    return price ? price + " em pagamento único" : "Conheça a oferta da Bomba Caseira";
   }
 
   function show(index) {
@@ -28,7 +35,9 @@
     const banner = document.querySelector("#main .st-bf");
     const offset = banner ? Math.max(0, banner.getBoundingClientRect().bottom) : 0;
     toast.style.setProperty("--offer-toast-offset", offset + "px");
-    message.textContent = offerMessage(index);
+    const [name, location] = purchases[(firstPurchase + index) % purchases.length];
+    buyer.textContent = name;
+    place.textContent = location;
     toast.hidden = false;
     dismissTimer = window.setTimeout(hide, 4700);
     if (index === 0) nextTimer = window.setTimeout(() => show(1), 65000);

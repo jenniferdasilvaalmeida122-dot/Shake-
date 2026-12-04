@@ -693,3 +693,9 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
     to { opacity: 1; transform: translateY(0); }
   }
 }
+
+.shake-offer-toast .shake-offer-toast-place {
+  margin-top: 2px;
+  color: #655950;
+  font-size: 11px;
+}
