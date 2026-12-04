@@ -332,3 +332,14 @@
   color: var(--chat-ink);
   font-size: 23px;
 }
+
+.bomba-chat-card .bomba-chat-offer {
+  min-height: 42px;
+  padding: 7px 12px;
+  border: 1px solid var(--chat-green);
+  border-radius: 11px;
+  background: var(--chat-green);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 750;
+}

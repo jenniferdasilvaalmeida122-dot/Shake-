@@ -2,7 +2,7 @@
   const stages = {
     desire: {
       number: 1,
-      messages: ["Oii, linda! 🧡", "Se você pudesse escolher, qual seria a transformação dos seus sonhos?"],
+      messages: ["Oii, musa! 🧡", "Me conta… se você pudesse mudar uma coisa no espelho hoje, o que seria?"],
       choices: [
         ["pernas", "Engrossar minhas pernas 🦵", "difficulty"],
         ["bumbum", "Ganhar um bumbum GG 🍑", "difficulty"],
@@ -11,74 +11,67 @@
     },
     difficulty: {
       number: 2,
-      messages: ["Amei! 😍", "Mas me conta… o que mais atrapalha você a conquistar esse resultado hoje?"],
+      messages: ["Amei!", "Mas me conta… o que mais atrapalha você a conquistar esse resultado hoje?"],
       choices: [
-        ["peso", "Como bastante, mas não consigo ganhar corpo", "nutrition", "Entendo. É frustrante sentir que você come bastante e ainda não vê a mudança que procura."],
-        ["comer", "Fico cheia rapidinho e não consigo comer mais", "nutrition", "Faz sentido. Quando você fica cheia rápido, pode ser difícil aumentar as porções."],
+        ["peso", "Como bastante, mas não consigo ganhar corpo", "nutrition", "Entendo. Dá frustração comer bastante e ainda não ver a mudança que procura."],
+        ["comer", "Fico cheia rapidinho e não consigo comer mais", "nutrition", "Quando você fica cheia rápido, aumentar as porções pode ser difícil mesmo."],
         ["volume", "Treino perna e glúteo, mas não vejo resultado", "nutrition", "Se você já treina, vale olhar também para o que come e como descansa ao longo da semana."],
-        ["medo_barriga", "Quero ganhar massa, mas tenho medo de ganhar barriga", "nutrition", "É compreensível ter esse receio. Não dá para escolher onde o corpo acumula gordura, mas você pode acompanhar suas medidas e ajustar sua rotina aos poucos."],
-        ["alimentacao", "Não sei o que comer para crescer", "nutrition", "Com tanta dica por aí, é normal ficar na dúvida. Vamos começar pelo básico."],
+        ["medo_barriga", "Quero ganhar massa, mas tenho medo de ganhar barriga", "nutrition", "É compreensível. O corpo distribui o ganho de peso de um jeito próprio, e acompanhar suas medidas pode ajudar a entender sua evolução."],
+        ["alimentacao", "Não sei o que comer para crescer", "nutrition", "Com tanta dica por aí, é normal ficar na dúvida. Vamos começar com uma ideia simples."],
       ],
     },
     nutrition: {
       number: 3,
       messages: [
-        "Você sabia que uma mulher pode comer 6 vezes ao dia e ainda assim não consumir calorias suficientes para ganhar massa?",
-        "Parece estranho, né? 😳",
-        "Mas seus músculos não contam quantas vezes você comeu.",
-        "Eles precisam receber calorias e proteínas suficientes para crescer.",
-        "E é aí que muita mulher erra: aumenta o tamanho do prato quando poderia aumentar a quantidade de calorias de cada refeição.",
-        "Faz sentido, né?",
+        "E se eu te dissesse que você não precisa aumentar o tamanho do prato para ganhar mais perna e bumbum? 👀🍑",
+        "Existe uma diferença ENORME entre comer muito e consumir muitas calorias.",
+        "E entender essa diferença pode facilitar MUITO seu ganho de massa…",
       ],
       choices: [
-        ["concordo", "Sim! Nunca tinha pensado nisso", "mechanism"],
-        ["entender", "Quero entender melhor", "mechanism", "Duas refeições do mesmo tamanho podem ter quantidades diferentes de calorias, dependendo dos ingredientes."],
+        ["entender", "Como assim? 😳", "mechanism", "Duas porções do mesmo tamanho podem fornecer quantidades diferentes de energia. Os ingredientes fazem diferença."],
+        ["descobrir", "Quero descobrir!", "mechanism"],
       ],
     },
     mechanism: {
       number: 4,
       messages: [
-        "Agora imagina concentrar centenas de calorias em um único copo de vitamina… 👀",
-        "Sem precisar empurrar mais um prato de comida, comprar suplementos caros ou passar horas na cozinha.",
-        "É justamente essa a vantagem dos hipercalóricos caseiros!",
-        "Mais calorias em menos volume de comida.",
-        "Imagina como isso facilitaria sua rotina! 😍",
+        "Imagina consumir cerca de 700 calorias em uma única vitamina, usando apenas 4 ingredientes de supermercado. 😳",
+        "Sem precisar comer até passar mal ou gastar uma fortuna com hipercalóricos proteicos caros.",
+        "Essa é a vantagem das Bombas Caseiras! 🍑",
+        "Quer descobrir quais são esses 4 ingredientes?",
       ],
       choices: [
-        ["facilitaria", "Facilitaria muito!", "recipe"],
-        ["demonstracao", "Quero ver uma receita", "recipe"],
+        ["demonstracao", "Quero ver a receita! 😍", "recipe"],
+        ["me_mostra", "Me mostra!", "recipe"],
       ],
     },
     recipe: {
       number: 5,
       messages: [
-        "Olha só essa BOMBA de calorias! 😳",
-        "Tudo isso em uma única vitamina, com apenas 4 ingredientes!",
-        "Agora imagina ter 360 combinações como essa à sua disposição, sem precisar comer até passar mal ou tomar sempre a mesma vitamina…",
+        "Olha só essa vitamina rica em proteína! 🔥",
+        "Basta bater tudo no liquidificador!",
+        "Agora imagina ter 360 receitas assim, uma diferente pra cada dia, pra nunca enjoar e facilitar seu ganho de massa…",
       ],
       choices: [["mais_receitas", "Quero conhecer essas receitas! 😍", "product"]],
     },
     product: {
       number: 6,
       messages: [
-        "É exatamente essa a proposta da BOMBA CASEIRA! 🍑",
-        "O Método das Ex-Magrinhas reúne 360 receitas hipercalóricas caseiras para mulheres que querem engrossar as pernas, ganhar bunda e desenvolver um shape mais volumoso.",
+        "Te apresento a BOMBA CASEIRA! 🍑",
+        "O Método do bumbum GG reúne 360 receitas de hipercalóricos proteicos caseiros para quem quer engrossar as pernas, ganhar bunda GG e desenvolver um shape mais volumoso.",
         "Olha só essas evoluções! 😳👇",
-        "Mais pernas, mais glúteos e foco no ganho de massa saudável. 🍑",
-        "Imagina acompanhar sua própria evolução no espelho e perceber a diferença até naquela calça jeans que você adora! 😍",
+        "Mais pernas, mais glúteos e foco no ganho de massa saudável.",
+        "Já imaginou perceber a diferença até naquela calça jeans que você adora? 😍",
       ],
       choices: [
-        ["metodo", "Quero conhecer o método! 🍑", "offer"],
-        ["entregaveis", "O que está incluso?", "offer", "Além das receitas de shakes, a oferta inclui quatro bônus de receitas proteicas."],
-        ["valor", "Quero saber o valor", "offer", "Aqui estão o valor e as condições da oferta atual."],
+        ["metodo", "Quero começar! 🍑", "offer"],
+        ["entregaveis", "O que vou receber?", "offer", "Além das receitas de shakes, a oferta inclui quatro bônus de receitas proteicas."],
+        ["valor", "Quanto custa?", "offer", "Aqui estão o valor e as condições da oferta atual."],
       ],
     },
     offer: {
       number: 7,
-      messages: [
-        "Chega de ficar sem saber o que comer para ganhar corpo!",
-        "Agora você pode dar aos seus músculos o combustível necessário para acompanhar seus treinos.",
-      ],
+      messages: ["Chega de ficar sem saber o que comer para ganhar corpo!"],
       choices: [],
     },
   };
@@ -166,7 +159,6 @@
       list(["🥛 300 ml de leite integral", "🍌 2 bananas médias", "🥜 30 g de pasta de amendoim", "🌾 40 g de aveia"]),
       element("p", "🔥 Aproximadamente 700 calorias"),
       element("p", "💪 Aproximadamente 25 g de proteína"),
-      element("p", "Bata tudo no liquidificador até ficar cremoso. Sirva gelado."),
     );
     const credit = element("a", "Foto: Ourlibrary / Wikimedia Commons (CC0)", "bomba-chat-credit");
     credit.href = "https://commons.wikimedia.org/wiki/File:Banana_Smoothie.jpg";
@@ -212,7 +204,7 @@
     });
     frame.append(image);
     controls.append(previous, position, next);
-    gallery.append(frame, controls);
+    gallery.append(element("h3", "ANTES × DEPOIS"), frame, controls);
     showPhoto();
     return gallery;
   }
@@ -235,26 +227,47 @@
     const price = document.querySelector("#pricing .shake-offer-total")?.textContent.trim();
     offer.append(
       element("p", "Método das Ex-Magrinhas", "bomba-chat-card-label"),
-      element("p", "360 receitas hipercalóricas caseiras."),
+      element("p", "360 RECEITAS HIPERCALÓRICAS CASEIRAS"),
       list([
-        "🔥 Quase uma receita diferente por dia durante um ano.",
-        "🔥 Mais calorias sem precisar comer até passar mal.",
+        "🔥 Quase uma receita diferente por dia durante um ano inteiro.",
+        "🔥 Mais calorias sem comer pratos gigantes.",
         "🔥 Vitaminas bomba com ingredientes simples de supermercado.",
         "🔥 Hipercalóricos caseiros sem depender de suplementos caros.",
         "🔥 Receitas variadas para não enjoar.",
-        "🔥 Mais praticidade para manter sua alimentação e acompanhar seus treinos.",
+        "🔥 Mais combustível para o crescimento das pernas e glúteos com seus treinos.",
       ]),
     );
+    const summary = element("div", null, "bomba-chat-card");
+    const details = element("button", "QUERO GANHAR PERNAS E BUMBUM GG 🍑", "bomba-chat-offer");
+    details.type = "button";
+    const summaryTitle = element("h3", "Olha tudo que você leva hoje 👇");
+    summaryTitle.tabIndex = -1;
+    details.addEventListener("click", () => {
+      track("bomba_chat_choice_select", { choice_id: "ver_resumo_oferta", next_step: "offer" });
+      summaryTitle.focus({ preventScroll: true });
+      body.scrollTop += summaryTitle.getBoundingClientRect().top - body.getBoundingClientRect().top;
+    });
+    summary.append(
+      summaryTitle,
+      list(["✅ 360 receitas de Bomba Caseira pra glúteo e pernas", "✅ Ingredientes simples de supermercado", "✅ Pronta em 3 minutos"]),
+    );
     if (bonuses.length) {
-      offer.append(element("p", "Bônus inclusos", "bomba-chat-card-label"), list(bonuses));
+      summary.append(list(bonuses.map((bonus, i) => "🎁 Bônus " + (i + 1) + ": " + bonus)));
     }
-    if (price) offer.append(element("p", price + " · pagamento único", "bomba-chat-card-price"));
+    const previousPrice = document.querySelector("#pricing .shake-offer-terms del")?.textContent.trim();
+    if (price) {
+      summary.append(
+        element("p", (previousPrice ? previousPrice + " por apenas " : "") + price, "bomba-chat-card-price"),
+        element("p", "Menos de R$ 0,45 por dia 😱", "bomba-chat-offer-note"),
+      );
+    }
+    offer.append(details, summary);
     return offer;
   }
 
   function showPurchase() {
     const checkout = checkoutLink();
-    const link = element("a", "QUERO GANHAR PERNAS E BUMBUM 🍑", "bomba-chat-offer");
+    const link = element("a", "QUERO MEU BUMBUM NA NUCA 🍑", "bomba-chat-offer");
     link.href = checkout || "#pricing";
     if (!checkout) {
       actions.append(element("p", "Veja a oferta na página. O link de pagamento ainda não está disponível.", "bomba-chat-offer-note"));
