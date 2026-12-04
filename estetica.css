@@ -95,11 +95,21 @@ body {
 #main [data-screen-label="Hero"] .st-btn-red {
   max-width: 100%;
   padding: 15px 23px !important;
-  box-shadow: 0 8px 24px #07954145;
+  background: linear-gradient(110deg, #067534, #42810b) !important;
+  box-shadow: 0 8px 24px #09834442;
   text-transform: uppercase;
   letter-spacing: .035em;
   font-size: 14px !important;
   white-space: normal !important;
+}
+
+#main [data-screen-label="Hero"] .st-btn-red:hover {
+  background: #086934 !important;
+}
+
+#main section[data-screen-label="Real women real results"] {
+  --shake-accent: #08783f;
+  --shake-orange: #c44a0c;
 }
 
 #main section[data-screen-label] h2 {
