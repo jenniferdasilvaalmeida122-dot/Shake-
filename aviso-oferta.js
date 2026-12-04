@@ -3,36 +3,40 @@
   const pricing = document.getElementById("pricing");
   if (!toast || !pricing) return;
 
-  const priceLabel = toast.querySelector(".shake-offer-toast-price");
+  const message = toast.querySelector(".shake-offer-toast-message");
   const close = toast.querySelector("button");
-  let timer;
+  let dismissTimer;
+  let nextTimer;
 
   function hide() {
-    window.clearTimeout(timer);
+    window.clearTimeout(dismissTimer);
     toast.hidden = true;
+  }
+
+  function offerMessage(index) {
+    if (index === 1) return "360 receitas hipercalóricas caseiras";
+    const price = pricing.querySelector(".shake-offer-total")?.textContent.trim();
+    return price ? price + " em pagamento único" : "Conheça a oferta da Bomba Caseira";
+  }
+
+  function show(index) {
+    if (document.visibilityState === "hidden" || document.querySelector(".bomba-chat-panel:not([hidden])")) {
+      nextTimer = window.setTimeout(() => show(index), 10000);
+      return;
+    }
+
+    const banner = document.querySelector("#main .st-bf");
+    const offset = banner ? Math.max(0, banner.getBoundingClientRect().bottom) : 0;
+    toast.style.setProperty("--offer-toast-offset", offset + "px");
+    message.textContent = offerMessage(index);
+    toast.hidden = false;
+    dismissTimer = window.setTimeout(hide, 4700);
+    if (index === 0) nextTimer = window.setTimeout(() => show(1), 65000);
   }
 
   close.addEventListener("click", () => {
     hide();
-    pricing.setAttribute("tabindex", "-1");
-    pricing.focus({ preventScroll: true });
+    window.clearTimeout(nextTimer);
   });
-
-  const observer = new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting) return;
-    const price = pricing.querySelector(".shake-offer-total")?.textContent.trim();
-    if (!price) return;
-
-    priceLabel.textContent = price;
-    const banner = document.querySelector("#main .st-bf");
-    const offset = banner ? Math.max(0, banner.getBoundingClientRect().bottom) : 0;
-    toast.style.setProperty("--offer-toast-offset", offset + "px");
-    toast.hidden = false;
-    observer.disconnect();
-    timer = window.setTimeout(() => {
-      if (!toast.contains(document.activeElement) && !toast.matches(":hover")) hide();
-    }, 6500);
-  }, { rootMargin: "-10% 0px -20% 0px" });
-
-  observer.observe(pricing);
+  nextTimer = window.setTimeout(() => show(0), 18000);
 })();
