@@ -1,51 +1,71 @@
 (() => {
-  const flows = [
-    {
-      id: "dificuldade_ganhar_peso",
-      label: "Como muito, mas não consigo ganhar peso.",
-      messages: [
-        "É frustrante sentir que você come bastante e mesmo assim não vê o peso subir. 🧡",
-        "Pode ser que alguns dias fiquem mais corridos e, na média da semana, você ainda consuma menos energia do que imagina.",
-        "Um shake caseiro entre as refeições pode ajudar a complementar a alimentação. O guia traz combinações com ingredientes simples para você encaixar na sua rotina.",
+  const stages = {
+    desire: {
+      number: 1,
+      messages: ["Oii, linda! 🧡", "Se você pudesse escolher, quais curvas gostaria de desenvolver?"],
+      choices: [
+        ["pernas", "Pernas mais grossas", "difficulty", "Vamos pensar no que pode te ajudar a sustentar a rotina de treino de pernas."],
+        ["bumbum", "Bumbum mais volumoso", "difficulty", "Vamos ver como a alimentação pode apoiar o treino de glúteos."],
+        ["ambos", "Os dois! 😍", "difficulty", "Pernas e glúteos podem fazer parte do mesmo plano de treino e alimentação. 🍑"],
       ],
     },
-    {
-      id: "volume_pernas_gluteos",
-      label: "Quero ganhar volume nas pernas e no bumbum.",
-      messages: [
-        "Entendo! Dá vontade de saber por onde começar, principalmente quando você já se esforça no treino. 🍑",
-        "Ganhar volume envolve treino de força, descanso e alimentação suficiente. O shake pode facilitar a parte da alimentação nos dias mais corridos.",
-        "Na Bomba Caseira, você encontra receitas para complementar as refeições, variar os sabores e se organizar ao longo da semana.",
+    difficulty: {
+      number: 2,
+      messages: ["Me conta uma coisinha… Qual é a sua maior dificuldade para ganhar massa?"],
+      choices: [
+        ["comer", "Tenho dificuldade de comer bastante", "nutrition", "Quando porções maiores pesam, pode ser mais prático complementar a alimentação com um lanche que caiba na sua rotina."],
+        ["volume", "Treino, mas ganho pouco volume", "nutrition", "Se você já treina e vê pouca evolução, vale olhar também para o que come ao longo da semana e para o seu descanso."],
+        ["alimentacao", "Não sei como me alimentar", "nutrition", "Com tanta dica por aí, é normal ficar perdida. Você pode começar observando como são suas refeições e seus lanches hoje."],
+        ["inicio", "Ainda estou começando", "nutrition", "Tudo bem começar aos poucos. Escolher um horário que você consegue manter já ajuda a organizar a alimentação."],
       ],
     },
-    {
-      id: "medo_ganhar_barriga",
-      label: "Tenho medo de ganhar barriga.",
+    nutrition: {
+      number: 3,
       messages: [
-        "Faz sentido ter esse receio quando você quer ganhar massa e fica na dúvida sobre quanto comer.",
-        "A distribuição do ganho varia de pessoa para pessoa. Você pode começar com uma porção que caiba na sua rotina e acompanhar como seu corpo responde ao longo das semanas.",
-        "O guia traz opções de shakes e ingredientes. Assim fica mais fácil variar as combinações e ajustar o que você prepara conforme sua rotina.",
+        "Sabia que o treino é apenas uma parte do processo?",
+        "Seus músculos também precisam receber calorias e nutrientes suficientes para se desenvolver. Por isso, cuidar da alimentação é tão importante quanto manter uma rotina de exercícios. Faz sentido, né?",
+      ],
+      choices: [
+        ["concordo", "Sim, faz todo sentido!", "mechanism"],
+        ["entender", "Quero entender melhor", "mechanism", "O treino estimula os músculos. A alimentação fornece energia e nutrientes, e o descanso dá tempo para a recuperação."],
       ],
     },
-    {
-      id: "custo_suplementos",
-      label: "Não tenho dinheiro para suplementos caros.",
+    mechanism: {
+      number: 4,
       messages: [
-        "Pesa no bolso mesmo, especialmente quando parece que toda dica começa com uma lista de suplementos. 🧡",
-        "Banana, aveia e pasta de amendoim são exemplos de ingredientes que podem acrescentar energia a um shake caseiro.",
-        "A Bomba Caseira reúne ideias que você pode preparar no liquidificador, com ingredientes de supermercado e sabores para variar.",
+        "Agora imagina poder complementar sua alimentação com shakes cremosos e gostosos…",
+        "Preparados na sua própria cozinha, com ingredientes simples que você encontra no supermercado. Isso facilitaria sua rotina?",
+      ],
+      choices: [
+        ["facilitaria", "Sim, facilitaria muito! 😍", "recipe", "Pensa em já ter uma combinação à mão para o próximo lanche."],
+        ["demonstracao", "Quero ver como funciona", "recipe", "Vou te mostrar uma combinação com quatro ingredientes."],
+        ["duvidas", "Ainda tenho dúvidas", "recipe", "Tudo bem! O shake pode complementar um lanche conforme a sua rotina. Ele não substitui o treino nem determina em que parte do corpo você vai ganhar volume."],
       ],
     },
-    {
-      id: "funcionamento_metodo",
-      label: "Quero saber como funciona o método.",
+    recipe: {
+      number: 5,
+      messages: ["Olha só essa combinação! 🥰", "Banana + aveia + leite + pasta de amendoim. Ingredientes simples que podem ser combinados para preparar um shake hipercalórico."],
+      choices: [["mais_receitas", "Quero conhecer mais receitas", "product"]],
+    },
+    product: {
+      number: 6,
       messages: [
-        "Claro! A ideia é ter receitas à mão para aqueles dias em que falta tempo ou você fica sem saber o que preparar.",
-        "Você escolhe uma receita do guia, separa os ingredientes e prepara o shake para complementar sua alimentação, por exemplo, no lanche.",
-        "A Bomba Caseira reúne receitas, ideias de planejamento e quatro bônus. Quer conferir tudo o que vem na oferta?",
+        "É exatamente essa a proposta da Bomba Caseira! 🍑",
+        "O Método das Ex-Magrinhas reúne 360 receitas de hipercalóricos caseiros para mulheres que desejam complementar sua alimentação e desenvolver suas curvas.",
+        "Imagine ter diversas opções de shakes gostosos para variar durante a semana, sem precisar ficar procurando receitas na internet.",
+      ],
+      choices: [
+        ["metodo", "Quero conhecer o método", "offer", "As receitas ajudam você a escolher o que preparar e encaixar na sua rotina."],
+        ["entregaveis", "O que está incluso?", "offer", "Além das receitas de shakes, a oferta inclui quatro bônus de receitas proteicas."],
+        ["valor", "Quero saber o valor", "offer", "Aqui estão o valor e as condições da oferta atual."],
       ],
     },
-  ];
+    offer: {
+      number: 7,
+      messages: ["Aqui está a oferta da Bomba Caseira. 🍑"],
+      choices: [],
+    },
+  };
 
   const chat = document.getElementById("bomba-chat");
   if (!chat) return;
@@ -54,122 +74,211 @@
   const launcher = chat.querySelector(".bomba-chat-launcher");
   const nudge = chat.querySelector(".bomba-chat-nudge");
   const closeButton = chat.querySelector(".bomba-chat-close");
+  const skipButton = chat.querySelector(".bomba-chat-skip");
+  const restartButton = chat.querySelector(".bomba-chat-restart");
   const body = chat.querySelector(".bomba-chat-body");
   const log = chat.querySelector(".bomba-chat-log");
   const typing = chat.querySelector(".bomba-chat-typing");
   const actions = chat.querySelector(".bomba-chat-actions");
-  const greeting = "Oii! Me conta, qual é a sua maior dificuldade hoje?";
-  let opened = false;
+
+  let step = null;
+  let timer;
+  let journey = "guided";
+  let stageReady = false;
+  let stageViewed = false;
+  let abandonmentSent = false;
   let canShowNudge = false;
   let placementPending = false;
+  let completed = false;
 
   function track(event, details = {}) {
     const consent = window.Cookiebot?.consent;
     if (consent && consent.statistics !== true) return;
-    if (Array.isArray(window.dataLayer)) window.dataLayer.push({ event, ...details });
+    if (Array.isArray(window.dataLayer)) {
+      window.dataLayer.push({ event, funnel: "bomba_caseira", step, stage: stages[step]?.number, journey, ...details });
+    }
   }
 
   function scrollToLatest() {
-    body.scrollTop = body.scrollHeight;
+    if (!panel.hidden) body.scrollTop = body.scrollHeight;
+  }
+
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
   }
 
   function message(text, visitor = false) {
-    const bubble = document.createElement("p");
-    bubble.className = visitor ? "bomba-chat-message bomba-chat-message--visitor" : "bomba-chat-message";
-    bubble.textContent = text;
+    const bubble = element("p", text, "bomba-chat-message");
+    if (visitor) bubble.classList.add("bomba-chat-message--visitor");
     log.append(bubble);
     scrollToLatest();
   }
 
-  function action(text, callback) {
-    const button = document.createElement("button");
+  function addChoice([id, text, next, response]) {
+    const button = element("button", text);
     button.type = "button";
-    button.textContent = text;
-    button.addEventListener("click", callback);
+    button.addEventListener("click", () => {
+      track("bomba_chat_choice_select", { choice_id: id, next_step: next });
+      if (step === "difficulty") track("bomba_chat_objection_select", { objection_id: id });
+      message(text, true);
+      enterStage(next, response);
+    });
     actions.append(button);
-    return button;
   }
 
-  function showOptions() {
-    actions.replaceChildren();
-    flows.forEach((flow) => action(flow.label, () => answer(flow)));
+  function card(title, source, alt) {
+    const article = element("article", null, "bomba-chat-card");
+    const image = element("img");
+    image.src = source;
+    image.alt = alt;
+    article.append(image, element("h3", title));
+    return article;
+  }
+
+  function list(items) {
+    const ul = element("ul");
+    items.forEach((item) => ul.append(element("li", item)));
+    return ul;
+  }
+
+  function recipeCard() {
+    const recipe = card("Shake de banana com aveia", "./media/bomba-chat-shake-demo.jpg", "Foto ilustrativa de uma vitamina de banana");
+    recipe.append(
+      list(["2 bananas maduras", "300 ml de leite integral", "4 colheres de sopa de aveia", "2 colheres de sopa de pasta de amendoim"]),
+      element("p", "Bata tudo no liquidificador até ficar cremoso. Sirva gelado."),
+    );
+    const credit = element("a", "Foto: Ourlibrary / Wikimedia Commons (CC0)", "bomba-chat-credit");
+    credit.href = "https://commons.wikimedia.org/wiki/File:Banana_Smoothie.jpg";
+    credit.target = "_blank";
+    credit.rel = "noopener noreferrer";
+    recipe.append(credit);
+    return recipe;
   }
 
   function checkoutLink() {
-    // Use only the dedicated Bomba Caseira offer, never the separate recurring plan.
     const checkout = document.querySelector("#pricing .shake-offer-featured a[href]");
-    if (!checkout || checkout.getAttribute("aria-disabled") === "true") return null;
-    const url = new URL(checkout.href, location.href);
-    return ["https:", "http:"].includes(url.protocol) && !checkout.getAttribute("href").startsWith("#")
-      ? checkout.getAttribute("href")
-      : null;
-  }
-
-  function showOffer(flow) {
-    const offer = document.createElement("a");
-    const checkout = checkoutLink();
-    offer.className = "bomba-chat-offer";
-    offer.href = checkout || "#pricing";
-    offer.textContent = checkout ? "Comprar a Bomba Caseira" : "Ver a oferta da Bomba Caseira";
-    offer.addEventListener("click", () => {
-      track("bomba_chat_purchase_click", {
-        objection_id: flow.id,
-        destination: checkout ? "checkout" : "offer",
-      });
-      closeChat(false);
-    });
-    actions.append(offer);
-    action("Ver outras dúvidas", () => {
-      message(greeting);
-      showOptions();
-      actions.querySelector("button").focus({ preventScroll: true });
-      scrollToLatest();
-    });
-    if (!panel.hidden && panel.contains(document.activeElement) && document.activeElement === closeButton) {
-      offer.focus({ preventScroll: true });
+    const href = checkout?.getAttribute("href")?.trim();
+    if (!href || href.startsWith("#") || checkout.getAttribute("aria-disabled") === "true") return null;
+    try {
+      const url = new URL(href, location.href);
+      return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
+    } catch {
+      return null;
     }
-    scrollToLatest();
   }
 
-  function answer(flow) {
-    track("bomba_chat_objection_select", { objection_id: flow.id });
-    closeButton.focus({ preventScroll: true });
-    actions.replaceChildren();
-    message(flow.label, true);
-    let index = 0;
+  function offerCard() {
+    const offer = card("Bomba Caseira — Método das Ex-Magrinhas", "./media/foto-topo-bb-ja.png", "Imagem do guia Bomba Caseira e das receitas de shakes");
+    const bonuses = [...document.querySelectorAll(".shake-bonuses li h3")].map((heading) => heading.textContent.trim());
+    const price = document.querySelector("#pricing .shake-offer-total")?.textContent.trim();
+    offer.append(element("p", "360 receitas de shakes hipercalóricos caseiros, com ingredientes simples e ideias para variar durante a semana."));
+    if (bonuses.length) {
+      offer.append(element("p", "Bônus inclusos", "bomba-chat-card-label"), list(bonuses));
+    }
+    if (price) offer.append(element("p", price + " · pagamento único", "bomba-chat-card-price"));
+    return offer;
+  }
 
-    function reply() {
+  function showPurchase() {
+    const checkout = checkoutLink();
+    const link = element("a", "QUERO COMEÇAR MINHA JORNADA 🍑", "bomba-chat-offer");
+    link.href = checkout || "#pricing";
+    if (!checkout) {
+      actions.append(element("p", "Veja a oferta na página. O link de pagamento ainda não está disponível.", "bomba-chat-offer-note"));
+    }
+    link.addEventListener("click", () => {
+      if (checkout) {
+        const clickId = window.crypto?.randomUUID?.();
+        track("bomba_chat_checkout_click", { chat_click_id: clickId });
+        track("bomba_chat_purchase_click", { destination: "checkout", chat_click_id: clickId });
+      } else {
+        track("bomba_chat_offer_click", { destination: "offer" });
+      }
+      closeChat(false);
+      if (!checkout) document.querySelector("#pricing")?.scrollIntoView();
+    });
+    actions.append(link);
+  }
+
+  function recordStageView() {
+    if (!stageReady || stageViewed || panel.hidden) return;
+    stageViewed = true;
+    track("bomba_chat_stage_view");
+    if (step === "offer") {
+      track("bomba_chat_offer_view", { checkout_available: Boolean(checkoutLink()) });
+      completed = true;
+      track("bomba_chat_funnel_complete", { full_journey: journey === "guided" });
+    }
+  }
+
+  function enterStage(next, response) {
+    window.clearTimeout(timer);
+    step = next;
+    stageReady = false;
+    stageViewed = false;
+    abandonmentSent = false;
+    skipButton.hidden = next === "offer";
+    if (actions.contains(document.activeElement)) closeButton.focus({ preventScroll: true });
+    actions.replaceChildren();
+    typing.hidden = true;
+    const stage = stages[next];
+    const messages = response ? [response, ...stage.messages] : stage.messages;
+
+    function reveal(index) {
+      if (index === messages.length) {
+        if (next === "recipe") log.append(recipeCard());
+        if (next === "offer") {
+          log.append(offerCard());
+          showPurchase();
+        }
+        stage.choices.forEach(addChoice);
+        stageReady = true;
+        recordStageView();
+        if (document.activeElement === closeButton && !panel.hidden) {
+          actions.querySelector("button, a")?.focus({ preventScroll: true });
+        }
+        scrollToLatest();
+        return;
+      }
       typing.hidden = false;
       scrollToLatest();
-      window.setTimeout(() => {
+      timer = window.setTimeout(() => {
         typing.hidden = true;
-        message(flow.messages[index]);
-        index += 1;
-        if (index < flow.messages.length) reply();
-        else showOffer(flow);
-      }, index === 0 ? 550 : 850);
+        message(messages[index]);
+        reveal(index + 1);
+      }, index === 0 ? 320 : 440);
     }
 
-    reply();
+    reveal(0);
+  }
+
+  function reportAbandonment(reason) {
+    if (!step || completed || abandonmentSent) return;
+    abandonmentSent = true;
+    track("bomba_chat_abandon", { reason });
   }
 
   function openChat(source) {
-    const firstOpen = !opened;
-    if (firstOpen) {
-      opened = true;
-      message(greeting);
-      showOptions();
-    }
+    const reopen = step !== null;
     nudge.hidden = true;
     launcher.hidden = true;
     launcher.setAttribute("aria-expanded", "true");
     panel.hidden = false;
-    track("bomba_chat_open", { source, reopen: !firstOpen });
-    (firstOpen ? actions.querySelector("button") : closeButton).focus({ preventScroll: true });
+    closeButton.focus({ preventScroll: true });
+    if (!reopen) enterStage("desire");
+    else {
+      abandonmentSent = false;
+      recordStageView();
+    }
+    track("bomba_chat_open", { source, reopen });
     scrollToLatest();
   }
 
   function closeChat(restoreFocus = true) {
+    reportAbandonment("close");
     panel.hidden = true;
     launcher.hidden = false;
     launcher.setAttribute("aria-expanded", "false");
@@ -177,7 +286,6 @@
     updatePlacement();
   }
 
-  // The closed launcher yields to sales CTAs when they pass behind it.
   function updatePlacement() {
     if (placementPending) return;
     placementPending = true;
@@ -191,7 +299,7 @@
       const offerRects = offers.map((offer) => offer.getBoundingClientRect());
       const blocked = offerRects.some((offer) => overlaps(dock, offer));
       if (blocked && document.activeElement !== launcher) launcher.style.visibility = "hidden";
-      nudge.hidden = opened || !canShowNudge || blocked;
+      nudge.hidden = step !== null || !canShowNudge || blocked;
       if (!nudge.hidden && offerRects.some((offer) => overlaps(nudge.getBoundingClientRect(), offer))) nudge.hidden = true;
     });
   }
@@ -199,9 +307,25 @@
   launcher.addEventListener("click", () => openChat("launcher"));
   nudge.addEventListener("click", () => openChat("nudge"));
   closeButton.addEventListener("click", () => closeChat());
+  skipButton.addEventListener("click", () => {
+    track("bomba_chat_choice_select", { choice_id: "ir_para_oferta", next_step: "offer" });
+    journey = "shortcut";
+    closeButton.focus({ preventScroll: true });
+    enterStage("offer");
+  });
+  restartButton.addEventListener("click", () => {
+    reportAbandonment("restart");
+    track("bomba_chat_restart");
+    completed = false;
+    journey = "guided";
+    log.replaceChildren();
+    closeButton.focus({ preventScroll: true });
+    enterStage("desire");
+  });
   panel.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeChat();
   });
+  window.addEventListener("pagehide", () => reportAbandonment("page_exit"));
   window.addEventListener("scroll", updatePlacement, { passive: true });
   window.addEventListener("resize", updatePlacement);
   chat.hidden = false;
