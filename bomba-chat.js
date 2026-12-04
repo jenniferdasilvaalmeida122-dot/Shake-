@@ -35,10 +35,10 @@
     mechanism: {
       number: 4,
       messages: [
-        "Imagina consumir cerca de 700 calorias em uma única vitamina, usando apenas 4 ingredientes de supermercado. 😳",
+        "Imagina consumir cerca de 700 calorias em uma única vitamina. Nesse exemplo, são só quatro ingredientes de supermercado. 😳",
         "Sem precisar comer até passar mal ou gastar uma fortuna com hipercalóricos proteicos caros.",
         "Essa é a vantagem das Bombas Caseiras! 🍑",
-        "Quer descobrir quais são esses 4 ingredientes?",
+        "Quer descobrir alguns exemplos?",
       ],
       choices: [
         ["demonstracao", "Quero ver a receita! 😍", "recipe"],
@@ -156,7 +156,7 @@
   function recipeCard() {
     const recipe = card("Shake de banana com aveia", "./media/bomba-chat-shake-demo.jpg", "Foto ilustrativa de uma vitamina de banana");
     recipe.append(
-      list(["🥛 300 ml de leite integral", "🍌 2 bananas médias", "🥜 30 g de pasta de amendoim", "🌾 40 g de aveia"]),
+      list(["🥛 Leite integral", "🍌 Banana", "🥜 Pasta de amendoim", "🌾 Aveia"]),
       element("p", "🔥 Aproximadamente 700 calorias"),
       element("p", "💪 Aproximadamente 25 g de proteína"),
     );
@@ -204,7 +204,12 @@
     });
     frame.append(image);
     controls.append(previous, position, next);
-    gallery.append(element("h3", "ANTES × DEPOIS"), frame, controls);
+    gallery.append(
+      element("h3", "ANTES × DEPOIS"),
+      frame,
+      controls,
+      list(["🔥 +X cm de glúteos", "🔥 +X cm de coxas", "🔥 X dias de evolução"]),
+    );
     showPhoto();
     return gallery;
   }
