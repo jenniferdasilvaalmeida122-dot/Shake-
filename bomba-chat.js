@@ -2,67 +2,78 @@
   const stages = {
     desire: {
       number: 1,
-      messages: ["Oii, linda! 🧡", "Se você pudesse escolher, quais curvas gostaria de desenvolver?"],
+      messages: ["Oii, linda! 🧡", "Me conta… se você pudesse escolher, qual dessas mudanças mais gostaria de ver no seu corpo?"],
       choices: [
-        ["pernas", "Pernas mais grossas", "difficulty", "Vamos pensar no que pode te ajudar a sustentar a rotina de treino de pernas."],
-        ["bumbum", "Bumbum mais volumoso", "difficulty", "Vamos ver como a alimentação pode apoiar o treino de glúteos."],
-        ["ambos", "Os dois! 😍", "difficulty", "Pernas e glúteos podem fazer parte do mesmo plano de treino e alimentação. 🍑"],
+        ["pernas", "Pernas mais grossas", "difficulty"],
+        ["bumbum", "Bumbum maior e mais volumoso", "difficulty"],
+        ["ambos", "Pernas e bumbum! 😍", "difficulty"],
       ],
     },
     difficulty: {
       number: 2,
-      messages: ["Me conta uma coisinha… Qual é a sua maior dificuldade para ganhar massa?"],
+      messages: ["Entendi, linda! 🥰", "Mas me conta uma coisinha…", "O que mais dificulta o seu ganho de massa hoje?"],
       choices: [
-        ["comer", "Tenho dificuldade de comer bastante", "nutrition", "Quando porções maiores pesam, pode ser mais prático complementar a alimentação com um lanche que caiba na sua rotina."],
-        ["volume", "Treino, mas ganho pouco volume", "nutrition", "Se você já treina e vê pouca evolução, vale olhar também para o que come ao longo da semana e para o seu descanso."],
-        ["alimentacao", "Não sei como me alimentar", "nutrition", "Com tanta dica por aí, é normal ficar perdida. Você pode começar observando como são suas refeições e seus lanches hoje."],
-        ["inicio", "Ainda estou começando", "nutrition", "Tudo bem começar aos poucos. Escolher um horário que você consegue manter já ajuda a organizar a alimentação."],
+        ["peso", "Como, como e não consigo ganhar peso", "nutrition", "Entendo como é frustrante comer várias vezes e sentir que o peso não sai do lugar."],
+        ["comer", "Não consigo comer grandes quantidades", "nutrition", "Faz sentido. Quando você se sente cheia rápido, uma porção maior pode não ser prática."],
+        ["volume", "Treino, mas ganho pouco volume", "nutrition", "Se você já treina, vale olhar também para como se alimenta e descansa ao longo da semana."],
+        ["alimentacao", "Não sei o que comer para ganhar massa", "nutrition", "Com tanta dica por aí, dá mesmo para ficar perdida. Vamos começar pelo básico."],
+        ["inicio", "Ainda estou começando", "nutrition", "Tudo bem começar aos poucos. Entender o papel da alimentação já é um bom primeiro passo."],
       ],
     },
     nutrition: {
       number: 3,
       messages: [
-        "Sabia que o treino é apenas uma parte do processo?",
-        "Seus músculos também precisam receber calorias e nutrientes suficientes para se desenvolver. Por isso, cuidar da alimentação é tão importante quanto manter uma rotina de exercícios. Faz sentido, né?",
+        "Sabia que comer bastante nem sempre significa consumir calorias suficientes para ganhar massa?",
+        "Você pode terminar uma refeição completamente cheia e, mesmo assim, não atingir a quantidade de calorias que seu corpo precisa ao longo do dia.",
+        "Por isso, além do treino, não importa apenas quanto você come, mas também o que você come.",
+        "Faz sentido, né?",
       ],
       choices: [
-        ["concordo", "Sim, faz todo sentido!", "mechanism"],
-        ["entender", "Quero entender melhor", "mechanism", "O treino estimula os músculos. A alimentação fornece energia e nutrientes, e o descanso dá tempo para a recuperação."],
+        ["concordo", "Sim! Nunca tinha pensado nisso", "mechanism"],
+        ["entender", "Quero entender melhor", "mechanism", "A sensação de estar cheia não diz exatamente quanta energia uma refeição forneceu. Ingredientes diferentes podem fornecer quantidades diferentes em porções do mesmo tamanho."],
       ],
     },
     mechanism: {
       number: 4,
       messages: [
-        "Agora imagina poder complementar sua alimentação com shakes cremosos e gostosos…",
-        "Preparados na sua própria cozinha, com ingredientes simples que você encontra no supermercado. Isso facilitaria sua rotina?",
+        "E se você pudesse consumir mais calorias sem precisar aumentar tanto o tamanho do seu prato? 👀",
+        "É justamente essa a vantagem dos hipercalóricos caseiros.",
+        "Combinando os ingredientes certos, você consegue preparar vitaminas cremosas, gostosas e ricas em calorias usando alimentos que encontra no supermercado.",
+        "Imagina como seria mais fácil complementar sua alimentação dessa forma, em vez de ficar se esforçando para comer pratos cada vez maiores… 😍",
       ],
       choices: [
-        ["facilitaria", "Sim, facilitaria muito! 😍", "recipe", "Pensa em já ter uma combinação à mão para o próximo lanche."],
-        ["demonstracao", "Quero ver como funciona", "recipe", "Vou te mostrar uma combinação com quatro ingredientes."],
-        ["duvidas", "Ainda tenho dúvidas", "recipe", "Tudo bem! O shake pode complementar um lanche conforme a sua rotina. Ele não substitui o treino nem determina em que parte do corpo você vai ganhar volume."],
+        ["facilitaria", "Facilitaria muito!", "recipe"],
+        ["demonstracao", "Quero ver uma receita", "recipe"],
       ],
     },
     recipe: {
       number: 5,
-      messages: ["Olha só essa combinação! 🥰", "Banana + aveia + leite + pasta de amendoim. Ingredientes simples que podem ser combinados para preparar um shake hipercalórico."],
-      choices: [["mais_receitas", "Quero conhecer mais receitas", "product"]],
+      messages: [
+        "Olha só um exemplo do que você pode preparar na sua própria cozinha! 🥰",
+        "🥛 Leite\n🍌 Banana\n🥜 Pasta de amendoim\n🌾 Aveia",
+        "Apenas alguns ingredientes simples para preparar uma vitamina hipercalórica deliciosa!",
+        "Agora imagina ter centenas de combinações como essa para variar durante a semana e consumir mais calorias sem precisar comer até passar mal…",
+      ],
+      choices: [["mais_receitas", "Quero conhecer essas receitas! 😍", "product"]],
     },
     product: {
       number: 6,
       messages: [
         "É exatamente essa a proposta da Bomba Caseira! 🍑",
-        "O Método das Ex-Magrinhas reúne 360 receitas de hipercalóricos caseiros para mulheres que desejam complementar sua alimentação e desenvolver suas curvas.",
-        "Imagine ter diversas opções de shakes gostosos para variar durante a semana, sem precisar ficar procurando receitas na internet.",
+        "O Método das Ex-Magrinhas reúne 360 receitas de hipercalóricos caseiros para mulheres que desejam ganhar massa, engrossar as pernas e desenvolver o bumbum.",
+        "Olha só a evolução de quem combinou o método com uma rotina de treinos! 😍",
+        "Ganhar curvas sem descuidar da cintura. 🍑",
+        "Imagine ter centenas de receitas gostosas à sua disposição, sem precisar gastar com hipercalóricos caros ou ficar procurando receitas na internet todos os dias.",
       ],
       choices: [
-        ["metodo", "Quero conhecer o método", "offer", "As receitas ajudam você a escolher o que preparar e encaixar na sua rotina."],
+        ["metodo", "Quero conhecer o método! 🍑", "offer"],
         ["entregaveis", "O que está incluso?", "offer", "Além das receitas de shakes, a oferta inclui quatro bônus de receitas proteicas."],
         ["valor", "Quero saber o valor", "offer", "Aqui estão o valor e as condições da oferta atual."],
       ],
     },
     offer: {
       number: 7,
-      messages: ["Aqui está a oferta da Bomba Caseira. 🍑"],
+      messages: ["Agora você pode parar de improvisar sua alimentação e começar a dar ao seu corpo o combustível necessário para acompanhar seus treinos! 🧡"],
       choices: [],
     },
   };
@@ -158,6 +169,47 @@
     return recipe;
   }
 
+  function resultsCarousel() {
+    const photos = [
+      "./media/primeiro-antes-depois.jpg",
+      "./media/galeria-shake-03-nova.png",
+      "./media/galeria-shake-05-nova.png",
+    ];
+    const gallery = element("article", null, "bomba-chat-card bomba-chat-results");
+    gallery.setAttribute("aria-label", "Galeria de antes e depois");
+    const frame = element("div", null, "bomba-chat-results-frame");
+    const image = element("img");
+    const controls = element("div", null, "bomba-chat-results-controls");
+    const previous = element("button", "‹");
+    const next = element("button", "›");
+    const position = element("span");
+    position.setAttribute("aria-live", "polite");
+    previous.type = next.type = "button";
+    previous.setAttribute("aria-label", "Foto anterior");
+    next.setAttribute("aria-label", "Próxima foto");
+    let current = 0;
+
+    function showPhoto() {
+      image.src = photos[current];
+      image.alt = "Foto comparativa de antes e depois " + (current + 1);
+      position.textContent = (current + 1) + " / " + photos.length;
+    }
+
+    previous.addEventListener("click", () => {
+      current = (current + photos.length - 1) % photos.length;
+      showPhoto();
+    });
+    next.addEventListener("click", () => {
+      current = (current + 1) % photos.length;
+      showPhoto();
+    });
+    frame.append(image);
+    controls.append(previous, position, next);
+    gallery.append(frame, controls);
+    showPhoto();
+    return gallery;
+  }
+
   function checkoutLink() {
     const checkout = document.querySelector("#pricing .shake-offer-featured a[href]");
     const href = checkout?.getAttribute("href")?.trim();
@@ -174,7 +226,16 @@
     const offer = card("Bomba Caseira — Método das Ex-Magrinhas", "./media/foto-topo-bb-ja.png", "Imagem do guia Bomba Caseira e das receitas de shakes");
     const bonuses = [...document.querySelectorAll(".shake-bonuses li h3")].map((heading) => heading.textContent.trim());
     const price = document.querySelector("#pricing .shake-offer-total")?.textContent.trim();
-    offer.append(element("p", "360 receitas de shakes hipercalóricos caseiros, com ingredientes simples e ideias para variar durante a semana."));
+    offer.append(
+      element("p", "360 receitas hipercalóricas caseiras para facilitar seu ganho de massa."),
+      list([
+        "Mais calorias sem precisar comer pratos gigantes.",
+        "Vitaminas cremosas, gostosas e fáceis de preparar.",
+        "Ingredientes simples de supermercado.",
+        "Receitas variadas para não enjoar.",
+        "Mais praticidade para manter sua alimentação.",
+      ]),
+    );
     if (bonuses.length) {
       offer.append(element("p", "Bônus inclusos", "bomba-chat-card-label"), list(bonuses));
     }
@@ -184,7 +245,7 @@
 
   function showPurchase() {
     const checkout = checkoutLink();
-    const link = element("a", "QUERO COMEÇAR MINHA JORNADA 🍑", "bomba-chat-offer");
+    const link = element("a", "QUERO COMEÇAR A GANHAR MASSA 🍑", "bomba-chat-offer");
     link.href = checkout || "#pricing";
     if (!checkout) {
       actions.append(element("p", "Veja a oferta na página. O link de pagamento ainda não está disponível.", "bomba-chat-offer-note"));
@@ -248,6 +309,7 @@
       timer = window.setTimeout(() => {
         typing.hidden = true;
         message(messages[index]);
+        if (next === "product" && index === (response ? 3 : 2)) log.append(resultsCarousel());
         reveal(index + 1);
       }, index === 0 ? 320 : 440);
     }
