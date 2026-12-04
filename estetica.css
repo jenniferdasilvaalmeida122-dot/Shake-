@@ -3,8 +3,8 @@ body {
 }
 
 #main {
-  --shake-accent: #c74700;
-  --shake-orange: #c74700;
+  --shake-accent: #ff5100;
+  --shake-orange: #ff5100;
   --shake-cream: #fffaf4;
   --shake-white: #fff;
   --shake-ink: #252018;
@@ -72,7 +72,7 @@ body {
   font-weight: 850 !important;
   line-height: 1.13 !important;
   text-transform: none !important;
-  color: var(--shake-accent) !important;
+  color: #c74700 !important;
   background: linear-gradient(115deg, #bd3900 10%, #e64b00 57%, #b75400);
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -165,7 +165,7 @@ body {
 }
 
 .shake-cardapio-fit h3 span {
-  color: #c74700;
+  color: #ff5100;
 }
 
 .shake-cardapio-fit h3::after {
@@ -459,7 +459,7 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 }
 
 .shake-offer-featured .shake-offer-bonuses {
-  color: #ba4c05;
+  color: #ed4d00;
 }
 
 .shake-offer-price-block {
@@ -550,4 +550,48 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 
 #pricing {
   scroll-margin-top: 42px;
+}
+
+.shake-progress-card {
+  min-width: 0;
+  padding: 24px clamp(14px, 5vw, 24px);
+  border-radius: 28px;
+  background: #fff;
+  color: var(--shake-ink);
+}
+
+.shake-progress-card h3 {
+  margin: 0;
+  font-size: clamp(20px, 6vw, 27px);
+  font-weight: 850;
+}
+
+.shake-progress-card p {
+  margin: 10px 0 16px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.shake-progress-card dl {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.shake-progress-card dl div {
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: #fff3e8;
+}
+
+.shake-progress-card dt {
+  color: #ad3900;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.shake-progress-card dd {
+  margin: 2px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
 }
