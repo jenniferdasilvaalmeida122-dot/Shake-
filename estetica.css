@@ -3,8 +3,8 @@ body {
 }
 
 #main {
-  --shake-accent: #ff5100;
-  --shake-orange: #ff5100;
+  --shake-accent: #08783f;
+  --shake-orange: #c44a0c;
   --shake-cream: #fffaf4;
   --shake-white: #fff;
   --shake-ink: #252018;
@@ -130,7 +130,7 @@ body {
   height: 4px;
   margin: 13px auto 0;
   border-radius: 99px;
-  background: #ffb300;
+  background: #f47727;
 }
 
 #main [data-screen-label="Get stronger from your living room"] h3 {
@@ -227,8 +227,8 @@ body {
 }
 
 #main section.shake-bonuses[data-screen-label] {
-  --bonus-orange: #ff6200;
-  --bonus-accent: #08783f;
+  --bonus-orange: #ff6b00;
+  --bonus-accent: #00a844;
   padding: 48px 12px !important;
   background: #fff9f2 !important;
   text-align: center;
@@ -338,7 +338,7 @@ body {
   padding: 4px 10px;
   border-radius: 999px;
   color: var(--bonus-accent);
-  background: #e1f7e9;
+  background: transparent;
   font-size: 11px;
   font-weight: 850;
   letter-spacing: .045em;
@@ -579,4 +579,55 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   padding: 18px;
   border-radius: 20px;
   background: linear-gradient(135deg, #e6ded9, #ded3cc);
+}
+
+#main [data-screen-label="Hero"] h1 {
+  color: #ff5100 !important;
+}
+
+#main section[data-screen-label="Para quem é o cardápio"] {
+  background: #fcf7ef !important;
+}
+
+.shake-cardapio-fit h3 span,
+#main .shake-bonuses h2 {
+  color: #08783f !important;
+}
+
+.shake-cardapio-fit li::before {
+  background: #d2f1df;
+  color: #087d3f;
+}
+
+#main [data-screen-label="Get stronger from your living room"] > div:nth-child(2) > div:first-child:has(.shake-phone-preview) {
+  background: #fff;
+}
+
+#main .st-btn-red:not([data-screen-label="Hero"] .st-btn-red),
+#main .shake-offer-buy {
+  background: #ff5100 !important;
+}
+
+#main .st-btn-red:not([data-screen-label="Hero"] .st-btn-red):hover {
+  background: #d23c00 !important;
+}
+
+#main .st-btn-soft,
+.shake-offer-featured .shake-offer-kicker {
+  background: #ffede2 !important;
+  color: #d74400 !important;
+}
+
+.shake-offer-featured {
+  --offer-green: #d74400;
+  border-color: #ff5100;
+  box-shadow: 0 6px 15px #ff510014;
+}
+
+.shake-offer-featured .shake-offer-recommended {
+  background: #ff5100;
+}
+
+.shake-offer-total {
+  color: #101828;
 }
