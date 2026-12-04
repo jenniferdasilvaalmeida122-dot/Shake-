@@ -32,9 +32,6 @@
       return;
     }
 
-    const banner = document.querySelector("#main .st-bf");
-    const offset = banner ? Math.max(0, banner.getBoundingClientRect().bottom) : 0;
-    toast.style.setProperty("--offer-toast-offset", offset + "px");
     const [name, location] = purchases[(firstPurchase + index) % purchases.length];
     buyer.textContent = name;
     place.textContent = location;
