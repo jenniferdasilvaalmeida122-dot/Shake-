@@ -625,7 +625,7 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   grid-template-columns: 29px minmax(0, 1fr) 30px;
   align-items: center;
   gap: 6px;
-  width: min(314px, calc(100vw - 84px));
+  width: min(190px, calc(100vw - 28px));
   padding: 3px 4px 3px 8px;
   box-sizing: border-box;
   pointer-events: none;
