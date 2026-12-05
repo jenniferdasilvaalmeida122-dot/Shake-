@@ -748,17 +748,3 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 #main section:is([data-screen-label="Get stronger from your living room"], [data-screen-label="Real women real results"]) > div:first-child h2 > div + div {
   color: #ff5100 !important;
 }
-
-@font-face {
-  font-family: "Inter";
-  src: url("./media/inter-titulos.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 600 700;
-  font-display: swap;
-}
-
-#main section[data-screen-label]:not([data-screen-label="Hero"]) :is(h2, h3) {
-  font-family: "Inter", var(--shake-font) !important;
-  font-weight: 600 !important;
-  font-stretch: normal !important;
-}
