@@ -6,7 +6,7 @@
 .bomba-chat {
   --chat-ink: #28211b;
   --chat-green: #08783f;
-  --chat-orange: #ff5100;
+  --chat-orange: #a45026;
   position: fixed;
   z-index: 110;
   inset: auto max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) auto;
