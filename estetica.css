@@ -332,13 +332,15 @@ body {
   text-transform: uppercase;
 }
 
-img[src*="/primeiro-antes-depois.jpg#"] {
+img[src*="/primeiro-antes-depois.jpg#"],
+img[src*="/media/comparacoes/comparacao-"] {
   width: 200% !important;
   max-width: none !important;
   aspect-ratio: 1.24 !important;
 }
 
-img[src$="/primeiro-antes-depois.jpg#depois"] {
+img[src$="/primeiro-antes-depois.jpg#depois"],
+img[src*="/media/comparacoes/comparacao-"][src$="#depois"] {
   margin-left: -100%;
 }
 
