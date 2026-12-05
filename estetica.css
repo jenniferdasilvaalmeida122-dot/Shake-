@@ -702,3 +702,59 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 .shake-offer-toast-place::before {
   content: "· ";
 }
+
+#main section.shake-guarantee[data-screen-label="Garantia"] {
+  background: #1e1e1e !important;
+  color: #e5e5e5;
+  padding: clamp(54px, 14.8vw, 76px) 16px !important;
+  text-align: center;
+}
+
+.shake-guarantee__seal {
+  display: grid;
+  place-items: center;
+  width: clamp(70px, 18.5vw, 94px);
+  aspect-ratio: 1;
+  margin: 0 auto clamp(22px, 5.8vw, 30px);
+  border: 2px solid #ffb51b;
+  border-radius: 50%;
+  background: #332b19;
+  color: #ffb51b;
+}
+
+.shake-guarantee__seal svg {
+  width: 47%;
+  height: 47%;
+}
+
+#main section.shake-guarantee[data-screen-label="Garantia"] h2 {
+  color: #ffb51b !important;
+  font-size: clamp(18px, 5.23vw, 26px) !important;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.shake-guarantee__term {
+  color: #ffb51b;
+  font-size: clamp(15px, 4.2vw, 21px);
+  font-weight: 800;
+  line-height: 1.55;
+  margin: clamp(18px, 5vw, 25px) 0 0;
+}
+
+.shake-guarantee__copy {
+  font-size: clamp(15px, 3.7vw, 18px);
+  line-height: 1.62;
+  margin: clamp(18px, 4.8vw, 24px) auto 0;
+  max-width: 465px;
+}
+
+.shake-guarantee__note {
+  color: #aaa9b4;
+  font-size: clamp(12px, 3.2vw, 16px);
+  font-weight: 800;
+  letter-spacing: .075em;
+  line-height: 1.45;
+  margin: clamp(22px, 6vw, 31px) 0 0;
+}
