@@ -154,7 +154,7 @@
   }
 
   function recipeCard() {
-    const recipe = card("Shake de banana com aveia", "./media/bomba-chat-shake-demo.jpg", "Foto ilustrativa de uma vitamina de banana");
+    const recipe = card("Shake de banana com aveia", "./media/otimizadas/bomba-chat-shake-demo.webp", "Foto ilustrativa de uma vitamina de banana");
     recipe.append(
       list(["🥛 Leite integral", "🍌 Banana", "🥜 Pasta de amendoim", "🌾 Aveia"]),
       element("p", "🔥 Aproximadamente 700 calorias"),
@@ -170,9 +170,9 @@
 
   function resultsCarousel() {
     const photos = [
-      "./media/primeiro-antes-depois.jpg",
-      "./media/galeria-shake-03-nova.png",
-      "./media/galeria-shake-05-nova.png",
+      "./media/otimizadas/primeiro-antes-depois.webp",
+      "./media/otimizadas/galeria-shake-03-nova.webp",
+      "./media/otimizadas/galeria-shake-05-nova.webp",
     ];
     const gallery = element("article", null, "bomba-chat-card bomba-chat-results");
     gallery.setAttribute("aria-label", "Galeria de antes e depois");
@@ -226,7 +226,7 @@
   }
 
   function offerCard() {
-    const offer = card("BOMBA CASEIRA 🍑", "./media/foto-topo-bb-ja.png", "Imagem do guia Bomba Caseira e das receitas de shakes");
+    const offer = card("BOMBA CASEIRA 🍑", "./media/otimizadas/foto-topo-bb-ja.webp", "Imagem do guia Bomba Caseira e das receitas de shakes");
     const bonuses = [...document.querySelectorAll(".shake-bonuses li h3")].map((heading) => heading.textContent.trim());
     const price = document.querySelector("#pricing .shake-offer-total")?.textContent.trim();
     offer.append(
