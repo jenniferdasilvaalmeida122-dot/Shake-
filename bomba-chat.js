@@ -82,6 +82,7 @@
   const panel = chat.querySelector(".bomba-chat-panel");
   const launcher = chat.querySelector(".bomba-chat-launcher");
   const nudge = chat.querySelector(".bomba-chat-nudge");
+  const badge = launcher.querySelector(".bomba-chat-unread");
   const closeButton = chat.querySelector(".bomba-chat-close");
   const skipButton = chat.querySelector(".bomba-chat-skip");
   const restartButton = chat.querySelector(".bomba-chat-restart");
@@ -97,6 +98,24 @@
   let stageViewed = false;
   let abandonmentSent = false;
   let canShowNudge = false;
+  let unread = 0;
+  let hasOpened = false;
+  let reminderTimers = [];
+  const openedKey = "bomba-chat-opened";
+  try {
+    hasOpened = sessionStorage.getItem(openedKey) === "1";
+  } catch {
+    // The conversation works when storage is disabled.
+  }
+
+  function setUnread(count) {
+    unread = count;
+    badge.hidden = count === 0;
+    badge.textContent = count > 99 ? "99+" : String(count);
+    launcher.setAttribute("aria-label", count === 0
+      ? "Abrir assistente Bomba Caseira"
+      : `Abrir assistente Bomba Caseira, ${count} ${count === 1 ? "mensagem nova" : "mensagens novas"}`);
+  }
   let placementPending = false;
   let completed = false;
 
@@ -123,6 +142,7 @@
     const bubble = element("p", text, "bomba-chat-message");
     if (visitor) bubble.classList.add("bomba-chat-message--visitor");
     log.append(bubble);
+    if (!visitor && panel.hidden && hasOpened) setUnread(unread + 1);
     scrollToLatest();
   }
 
@@ -351,8 +371,19 @@
 
   function openChat(source) {
     const reopen = step !== null;
+    hasOpened = true;
+    try {
+      sessionStorage.setItem(openedKey, "1");
+    } catch {
+      // Keep the opened state in this page when storage is disabled.
+    }
+    reminderTimers.forEach(id => window.clearTimeout(id));
+    reminderTimers = [];
+    canShowNudge = false;
+    setUnread(0);
     nudge.hidden = true;
     launcher.hidden = true;
+    chat.style.translate = "";
     launcher.setAttribute("aria-expanded", "true");
     panel.hidden = false;
     closeButton.focus({ preventScroll: true });
@@ -381,13 +412,18 @@
       placementPending = false;
       if (!panel.hidden) return;
       launcher.style.visibility = "";
+      chat.style.translate = "";
       const dock = launcher.getBoundingClientRect();
       const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
       const offers = [...document.querySelectorAll("#main :is(.st-btn-red, .st-btn-soft, .st-btn-light, .shake-offer-buy)")];
       const offerRects = offers.map((offer) => offer.getBoundingClientRect());
-      const blocked = offerRects.some((offer) => overlaps(dock, offer));
+      const offset = [0, 60, 120].find(distance => !offerRects.some(offer =>
+        overlaps(new DOMRect(dock.x, dock.y - distance, dock.width, dock.height), offer)
+      ));
+      const blocked = offset === undefined;
+      if (offset) chat.style.translate = `0 -${offset}px`;
       if (blocked && document.activeElement !== launcher) launcher.style.visibility = "hidden";
-      nudge.hidden = step !== null || !canShowNudge || blocked;
+      nudge.hidden = hasOpened || !canShowNudge || blocked;
       if (!nudge.hidden && offerRects.some((offer) => overlaps(nudge.getBoundingClientRect(), offer))) nudge.hidden = true;
     });
   }
@@ -418,8 +454,27 @@
   window.addEventListener("resize", updatePlacement);
   chat.hidden = false;
   updatePlacement();
-  window.setTimeout(() => {
+  function scheduleReminder(delay, action) {
+    reminderTimers.push(window.setTimeout(() => {
+      if (!hasOpened) action();
+    }, delay));
+  }
+
+  function showNudge() {
     canShowNudge = true;
     updatePlacement();
-  }, 20000);
+    scheduleReminder(7000, () => {
+      canShowNudge = false;
+      updatePlacement();
+    });
+  }
+
+  if (!hasOpened) {
+    scheduleReminder(2000, () => setUnread(1));
+    scheduleReminder(20000, showNudge);
+    scheduleReminder(65000, () => {
+      setUnread(unread + 1);
+      showNudge();
+    });
+  }
 })();

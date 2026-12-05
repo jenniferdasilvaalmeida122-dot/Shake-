@@ -52,13 +52,14 @@
   border-radius: 50%;
 }
 
-.bomba-chat-nudge:not([hidden]) + .bomba-chat-launcher::after {
+.bomba-chat-unread {
   position: absolute;
   inset: -4px -4px auto auto;
   display: grid;
   place-items: center;
-  width: 19px;
+  min-width: 19px;
   height: 19px;
+  padding-inline: 3px;
   border: 2px solid #fff;
   border-radius: 50%;
   background: #d62828;
@@ -66,7 +67,6 @@
   font-size: 11px;
   font-weight: 800;
   line-height: 1;
-  content: "1" / "";
 }
 
 .bomba-chat .bomba-chat-nudge {

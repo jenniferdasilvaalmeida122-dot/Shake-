@@ -746,7 +746,7 @@ img[src*="/media/comparacoes/comparacao-"][src$="#depois"] {
   margin: clamp(22px, 6vw, 31px) 0 0;
 }
 
-#main section:is([data-screen-label="Get stronger from your living room"], [data-screen-label="Real women real results"], [data-screen-label="I read these and I cry"]) > div:first-child h2 {
+#main section:is([data-screen-label="Get stronger from your living room"], [data-screen-label="Real women real results"], [data-screen-label="I read these and I cry"], [data-screen-label="Eu leio isso e choro"]) > div:first-child h2 {
   color: #1a1a1a !important;
 }
 
