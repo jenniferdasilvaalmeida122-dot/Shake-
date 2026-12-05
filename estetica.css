@@ -552,8 +552,7 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   color: #ff5100 !important;
 }
 
-.shake-cardapio-fit h3 span,
-#main .shake-bonuses h2 {
+.shake-cardapio-fit h3 span {
   color: #08783f !important;
 }
 
