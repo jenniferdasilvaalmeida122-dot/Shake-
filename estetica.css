@@ -214,6 +214,7 @@ body {
 }
 
 #main section.shake-bonuses[data-screen-label] {
+  --shake-accent: #1a1a1a;
   --bonus-orange: #ff6b00;
   --bonus-accent: #00a844;
   padding: 48px 12px !important;
