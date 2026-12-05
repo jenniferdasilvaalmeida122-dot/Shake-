@@ -40,7 +40,7 @@
   border-radius: 50%;
   background: #fff4e8;
   box-shadow: 0 5px 18px #38211226;
-  overflow: hidden;
+  position: relative;
 }
 
 .bomba-chat-launcher img {
@@ -49,6 +49,24 @@
   height: 100%;
   object-fit: cover;
   object-position: center 35%;
+  border-radius: 50%;
+}
+
+.bomba-chat-nudge:not([hidden]) + .bomba-chat-launcher::after {
+  position: absolute;
+  inset: -4px -4px auto auto;
+  display: grid;
+  place-items: center;
+  width: 19px;
+  height: 19px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #d62828;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+  content: "1" / "";
 }
 
 .bomba-chat .bomba-chat-nudge {
