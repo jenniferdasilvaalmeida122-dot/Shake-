@@ -208,7 +208,6 @@
       element("h3", "ANTES × DEPOIS"),
       frame,
       controls,
-      list(["🔥 +X cm de glúteos", "🔥 +X cm de coxas", "🔥 X dias de evolução"]),
     );
     showPhoto();
     return gallery;
