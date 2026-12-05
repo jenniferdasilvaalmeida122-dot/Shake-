@@ -750,3 +750,74 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 #main section:is([data-screen-label="Get stronger from your living room"], [data-screen-label="Real women real results"]) > div:first-child h2 > div + div {
   color: var(--shake-orange) !important;
 }
+
+shake-bonus-steps {
+  display: block;
+  margin: 24px auto 0;
+  max-width: 460px;
+}
+
+.shake-steps-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: 10px;
+  padding: 4px 8px 8px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 8px;
+  scrollbar-width: none;
+  overscroll-behavior-inline: contain;
+}
+
+.shake-steps-track figure {
+  margin: 0;
+  padding: 5px;
+  overflow: hidden;
+  scroll-snap-align: start;
+  border-radius: 15px;
+  border: 1px solid #ece9e6;
+  background: #fff;
+  box-shadow: 0 2px 7px #0000000a;
+}
+
+.shake-steps-track img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1.07;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #f7f7f7;
+}
+
+.shake-steps-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shake-steps-controls button {
+  display: grid;
+  place-items: center;
+  width: clamp(34px, 10vw, 44px);
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #59514c;
+  cursor: pointer;
+}
+
+.shake-steps-controls button[data-step]::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #b8b2ad;
+}
+
+.shake-steps-controls button[aria-current="true"]::after {
+  width: 18px;
+  background: #a45026;
+}
