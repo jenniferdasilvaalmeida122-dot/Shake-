@@ -823,3 +823,12 @@ shake-bonus-steps {
   width: 18px;
   background: #a45026;
 }
+
+.shake-testimonial-photo {
+  width: min(144px, 100%);
+  aspect-ratio: 1;
+  margin-top: 12px;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  background: #f7f7f7;
+}
