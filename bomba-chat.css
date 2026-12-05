@@ -40,7 +40,15 @@
   border-radius: 50%;
   background: #fff4e8;
   box-shadow: 0 5px 18px #38211226;
-  font-size: 27px;
+  overflow: hidden;
+}
+
+.bomba-chat-launcher img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
 }
 
 .bomba-chat .bomba-chat-nudge {
