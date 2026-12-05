@@ -37,18 +37,10 @@ body {
   margin-top: 0 !important;
   border-radius: 0 !important;
   padding-block: 46px !important;
-}
-
-#main section[data-screen-label]:nth-of-type(even) {
   background: var(--shake-cream) !important;
 }
 
-#main section[data-screen-label]:nth-of-type(odd) {
-  background: var(--shake-white) !important;
-}
-
 #main section[data-screen-label="Hero"] {
-  background: linear-gradient(180deg, #fff9f1, #fff 88%) !important;
   padding-block: 27px 36px !important;
 }
 
@@ -154,10 +146,6 @@ body {
   box-sizing: border-box;
 }
 
-#main section[data-screen-label="Para quem é o cardápio"] {
-  background: #fff !important;
-}
-
 .shake-cardapio-fit {
   max-width: 440px;
   margin-inline: auto;
@@ -229,7 +217,6 @@ body {
   --bonus-orange: #ff6b00;
   --bonus-accent: #00a844;
   padding: 48px 12px !important;
-  background: #fff9f2 !important;
   text-align: center;
 }
 
@@ -565,10 +552,6 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
   color: #ff5100 !important;
 }
 
-#main section[data-screen-label="Para quem é o cardápio"] {
-  background: #fcf7ef !important;
-}
-
 .shake-cardapio-fit h3 span,
 #main .shake-bonuses h2 {
   color: #08783f !important;
@@ -704,7 +687,6 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 }
 
 #main section.shake-guarantee[data-screen-label="Garantia"] {
-  background: #fff7ed !important;
   color: #30271f;
   padding: clamp(54px, 14.8vw, 76px) 16px !important;
   text-align: center;
