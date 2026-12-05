@@ -753,7 +753,7 @@ img[src$="/primeiro-antes-depois.jpg#depois"] {
 
 shake-bonus-steps {
   display: block;
-  margin: 24px auto 0;
+  margin: 0 auto 24px;
   max-width: 460px;
 }
 
