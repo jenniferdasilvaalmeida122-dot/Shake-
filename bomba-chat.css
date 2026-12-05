@@ -351,3 +351,26 @@
   font-size: 13px;
   font-weight: 750;
 }
+
+.bomba-chat-message:not(.bomba-chat-message--visitor) {
+  position: relative;
+  max-width: min(93%, calc(100% - 38px));
+  margin-inline-start: 38px;
+}
+
+.bomba-chat-message:not(.bomba-chat-message--visitor)::before {
+  position: absolute;
+  top: 0;
+  inset-inline-start: -38px;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ffd9c1;
+  border-radius: 50%;
+  background: #fff4e8 url("./media/chat-nutri.png") center 35% / cover no-repeat;
+  content: "";
+}
+
+.bomba-chat-message:not(.bomba-chat-message--visitor)
+  + .bomba-chat-message:not(.bomba-chat-message--visitor)::before {
+  content: none;
+}
