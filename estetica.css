@@ -835,3 +835,39 @@ shake-bonus-steps {
   border-radius: 12px;
   background: #f7f7f7;
 }
+
+#main [data-screen-label="Real women real results"] article > div:first-child > div > span {
+  transform: none !important;
+  padding: 4px 11px !important;
+  font-size: 12px !important;
+  font-weight: 550 !important;
+  color: #28211b !important;
+}
+
+#main [data-screen-label="Real women real results"] article {
+  border-radius: 20px !important;
+}
+
+#main [data-screen-label="Real women real results"] article > div:last-child > div:first-child {
+  font-size: 17px !important;
+  font-weight: 650 !important;
+  font-stretch: normal !important;
+  text-transform: none !important;
+}
+
+.shake-results-playback {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 2px auto -12px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #59514c;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shake-results-playback { display: none; }
+}
