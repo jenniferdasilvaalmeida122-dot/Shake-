@@ -529,6 +529,10 @@ img[src*="/media/comparacoes/comparacao-"][src$="#depois"] {
   box-shadow: 0 2px 7px #0002;
 }
 
+#main .st-bf:hover .st-bf-text {
+  text-decoration: none;
+}
+
 #pricing {
   scroll-margin-top: 42px;
 }
